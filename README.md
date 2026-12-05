@@ -45,16 +45,16 @@ Open empirical labor-market benchmark by **[VisaPath](https://visaspaths.com/en/
 
 | Country | Active SWE Roles | Registered Sponsor SWE Roles | Disclosed Pay Range (P25–P75) | Top Demanded ATS Skills |
 |---|---:|---:|---|---|
-| **United States (US)** | 28,361 | 6,747 (914 sponsors) | USD 135,000 – 282,066/yr (n=6,356 live postings) | communication, python, java, aws |
-| **United Kingdom (GB)** | 2,445 | 382 (148 sponsors) | GBP 70,000 – 160,000/yr (n=112 live postings) | communication, python, aws, java |
-| **Germany (DE)** | 5,560 | 3 (3 sponsors) | EUR 50,000 – 80,000/yr (n=449 live postings) | java, python, docker, javascript |
-| **Netherlands (NL)** | 1,642 | 83 (46 sponsors) | EUR 60,000 – 186,250/yr | plc, python, java, azure |
-| **Canada (CA)** | 3,470 | 64 (29 sponsors) | CAD 100,000 – 195,000/yr (n=145 live postings) | communication, python, java, cad |
-| **Australia (AU)** | 460 | 50 (18 sponsors) | USD 90,000 – 216,250/yr (n=6 live postings) | communication, python, aws, javascript |
-| **Ireland (IE)** | 530 | 65 (12 sponsors) | EUR 79,800 – 144,500/yr (n=15 live postings) | communication, java, aws, python |
-| **Singapore (SG)** | 1,742 | 5 (2 sponsors) | SGD 4,500 – 12,000/mo (n=819 live postings) | communication, java, python, aws |
-| **New Zealand (NZ)** | 86 | 24 (10 sponsors) | Varies by employer (verify against statutory visa floor) | communication, aws, azure, react |
-| **Switzerland (CH)** | 564 | 1 (1 sponsors) | EUR 90,000 – 138,750/yr (n=18 live postings) | java, python, communication, docker |
+| **United States (US)** | 28,361 | 6,747 (914 sponsors) | USD 135,000 – 282,066/yr (n=6,356 native-currency postings) | communication, python, java, aws |
+| **United Kingdom (GB)** | 2,445 | 382 (148 sponsors) | GBP 70,000 – 160,000/yr (n=112 native-currency postings) | communication, python, aws, java |
+| **Germany (DE)** | 5,560 | 3 (3 sponsors) | EUR 50,000 – 80,000/yr (n=449 native-currency postings) | java, python, docker, javascript |
+| **Netherlands (NL)** | 1,642 | 83 (46 sponsors) | Insufficient native-currency disclosed samples (verify against statutory visa floor) | plc, python, java, azure |
+| **Canada (CA)** | 3,470 | 64 (29 sponsors) | CAD 100,000 – 195,000/yr (n=145 native-currency postings) | communication, python, java, cad |
+| **Australia (AU)** | 460 | 50 (18 sponsors) | Insufficient native-currency disclosed samples (verify against statutory visa floor) | communication, python, aws, javascript |
+| **Ireland (IE)** | 530 | 65 (12 sponsors) | EUR 79,800 – 144,500/yr (n=15 native-currency postings) | communication, java, aws, python |
+| **Singapore (SG)** | 1,742 | 5 (2 sponsors) | SGD 4,500 – 12,000/mo (n=819 native-currency postings) | communication, java, python, aws |
+| **New Zealand (NZ)** | 86 | 24 (10 sponsors) | Insufficient native-currency disclosed samples (verify against statutory visa floor) | communication, aws, azure, react |
+| **Switzerland (CH)** | 564 | 1 (1 sponsor) | Insufficient native-currency disclosed samples (verify against statutory visa floor) | java, python, communication, docker |
 
 ---
 
