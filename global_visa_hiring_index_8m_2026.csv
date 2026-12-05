@@ -1,0 +1,16 @@
+country_iso,country_name,primary_visa_route,active_direct_ats_jobs,registered_sponsor_jobs,registered_sponsor_share_pct,explicit_visa_stated_jobs,explicit_no_sponsorship_trap_jobs,explicit_no_sponsorship_trap_pct,salary_disclosed_jobs,salary_disclosed_pct,remote_or_hybrid_jobs,remote_or_hybrid_pct,active_hiring_employers,active_registered_sponsor_employers,snapshot_version,updated_at
+US,United States,H-1B / F-1 OPT / STEM OPT / O-1,3092499,375002,12.13,918,56353,1.82,321968,10.41,139887,4.52,101968,6315,20261203T193255374910Z,2026-12-05
+DE,Germany,EU Blue Card / §18a / Chancenkarte,1705141,0,0.0,10,276,0.02,137042,8.04,36291,2.13,181215,6,20261203T193255374910Z,2026-12-05
+FR,France,Passeport Talent / Salarié,615586,0,0.0,1,97,0.02,16028,2.6,25931,4.21,0,0,20261203T193255374910Z,2026-12-05
+NL,Netherlands,IND Highly Skilled Migrant (Kennismigrant),332299,4643,1.4,20,239,0.07,9960,3.0,3669,1.1,5784,509,20261203T193255374910Z,2026-12-05
+BE,Belgium,Single Permit / EU Blue Card,251808,0,0.0,7,77,0.03,164,0.07,1355,0.54,0,0,20261203T193255374910Z,2026-12-05
+CA,Canada,LMIA / Global Talent Stream / PGWP,236158,8393,3.55,197,10792,4.57,6500,2.75,14488,6.13,45256,1356,20261203T193255374910Z,2026-12-05
+GB,United Kingdom,Skilled Worker / Graduate Visa / NHS Health & Care,153584,25526,16.62,117,4240,2.76,4121,2.68,20093,13.08,14109,1733,20261203T193255374910Z,2026-12-05
+SG,Singapore,Employment Pass (EP / COMPASS),115816,0,0.0,26,487,0.42,79814,68.91,2191,1.89,17893,8,20261203T193255374910Z,2026-12-05
+ES,Spain,Highly Qualified Professional / EU Blue Card,114097,0,0.0,55,192,0.17,32794,28.74,4158,3.64,0,0,20261203T193255374910Z,2026-12-05
+JP,Japan,Engineer / Specialist in Humanities / HSP,105343,0,0.0,59,133,0.13,218,0.21,3299,3.13,0,0,20261203T193255374910Z,2026-12-05
+SE,Sweden,Work Permit / EU Blue Card,103784,0,0.0,5,131,0.13,83,0.08,1210,1.17,0,0,20261203T193255374910Z,2026-12-05
+CH,Switzerland,B / L Work Permit (Cantonal Quota),86838,0,0.0,7,64,0.07,738,0.85,1296,1.49,10665,2,20261203T193255374910Z,2026-12-05
+AU,Australia,Subclass 482 (SID) / 186 / 494 / 485,47495,4354,9.17,97,759,1.6,170,0.36,3742,7.88,3291,159,20261203T193255374910Z,2026-12-05
+IE,Ireland,Critical Skills Employment Permit / Stamp 1G,15922,1446,9.08,23,249,1.56,308,1.93,1999,12.55,2192,231,20261203T193255374910Z,2026-12-05
+NZ,New Zealand,Accredited Employer Work Visa (AEWV),6063,1171,19.31,5,232,3.83,20,0.33,462,7.62,924,103,20261203T193255374910Z,2026-12-05
