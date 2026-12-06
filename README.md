@@ -13,7 +13,7 @@ Open empirical labor-market benchmark by **[VisaPath](https://visaspaths.com/en/
 - **408,814** live openings sit at officially registered government visa sponsors.
 - Only **4,052 postings (0.05%)** explicitly mention `"visa sponsorship"` in the job text — meaning **searching `"visa sponsorship"` on general job boards misses 99.0% of real sponsoring roles**.
 - **204,646 live listings** contain explicit `"no visa sponsorship / local work authorization required"` rejection clauses — peaking at **4.57%** in Canada (`10,792` roles), **3.83%** in New Zealand, **2.76%** in the UK (`4,240` roles), and **1.82%** in the US (`56,353` roles).
-- **Top 500 representative active visa-sponsoring employers** across 10 countries included in CSV/JSON (browse the full searchable directory & live jobs free at [visaspaths.com](https://visaspaths.com/guides/live-visa-sponsor-employer-checker-2026/)).
+- **Top 500 representative active visa-sponsoring employers** across 10 countries included in CSV/JSON (browse the full searchable directory & live jobs free at [visaspaths.com](https://visaspaths.com/visa-jobs/)).
 
 ---
 
@@ -60,50 +60,50 @@ Open empirical labor-market benchmark by **[VisaPath](https://visaspaths.com/en/
 
 ## Daily Sample: 40 Live Visa-Sponsoring Openings (2026-12-06)
 
-> Automatically refreshed daily. Filter live openings & direct employer links (zero login) at **[visaspaths.com/guides/live-visa-sponsor-employer-checker-2026/](https://visaspaths.com/guides/live-visa-sponsor-employer-checker-2026/)**.
+> Automatically refreshed daily. Search all **8,778,187 live direct-ATS openings & 10-country registered visa sponsors (zero login)** at **[visaspaths.com/visa-jobs/](https://visaspaths.com/visa-jobs/)** or check sponsor licences at **[live-visa-sponsor-employer-checker-2026](https://visaspaths.com/guides/live-visa-sponsor-employer-checker-2026/)**.
 
 | Employer | Role | Location | Visa Signal | Posted | Live Listing |
 |---|---|---|---|---|---|
-| **LS Tractor** | General Affairs & Administrative Specialist | Raleigh, NC, US (US) | Explicit Visa | 2026-12-04 | [View Live](https://visaspaths.com/guides/live-visa-sponsor-employer-checker-2026/) |
-| **Gentle Dental** | Dentist | Gentle Dental Lakewood, Lakewood, WA, United States (US) | Explicit Visa | 2026-11-20 | [View Live](https://visaspaths.com/guides/live-visa-sponsor-employer-checker-2026/) |
-| **QuickIntell** | Sales Executive, Healthcare Revenue Cycle Management (Commission Only) | Middletown (US) | Explicit Visa | 2026-11-23 | [View Live](https://visaspaths.com/guides/live-visa-sponsor-employer-checker-2026/) |
-| **Sky Lakes** | Urologist (MD/DO) - Full Time | Klamath Falls, OR, United States (US) | Explicit Visa | 2026-11-05 | [View Live](https://visaspaths.com/guides/live-visa-sponsor-employer-checker-2026/) |
-| **IVC** | Veterinary Internship - Internal Medicine | Manchester, Lancashire, England (GB) | Explicit Visa | 2026-10-27 | [View Live](https://visaspaths.com/guides/live-visa-sponsor-employer-checker-2026/) |
-| **Wayve** | Software Engineer, AI Libraries  | London, United Kingdom (GB) | Explicit Visa | 2026-10-05 | [View Live](https://visaspaths.com/guides/live-visa-sponsor-employer-checker-2026/) |
-| **TTP** | Mechanical Engineering Consultant - Energy & Process Technologies  | Cambridge, England, gb (GB) | Explicit Visa | 2026-11-13 | [View Live](https://visaspaths.com/guides/live-visa-sponsor-employer-checker-2026/) |
-| **3H Partners** | Strategy Consultant - French Proficiency | London, England, gb (GB) | Explicit Visa | 2026-11-16 | [View Live](https://visaspaths.com/guides/live-visa-sponsor-employer-checker-2026/) |
-| **Shabatura Farms Ltd.** | Field-grown crop farm labourer - harvesting | Windham Centre (ON) (CA) | Explicit Visa | 2026-10-27 | [View Live](https://visaspaths.com/guides/live-visa-sponsor-employer-checker-2026/) |
-| **Paskal Cattle Corporation** | beef cattle farm worker | 201052 HWY 25 (AB) (CA) | Explicit Visa | 2026-10-19 | [View Live](https://visaspaths.com/guides/live-visa-sponsor-employer-checker-2026/) |
-| **J & J Farms Ltd.** | general labourer - farm | Abbotsford (BC) (CA) | Explicit Visa | 2026-10-21 | [View Live](https://visaspaths.com/guides/live-visa-sponsor-employer-checker-2026/) |
-| **Chicken Little Farm inc** | general farm worker - livestock | St. Isidore (ON) (CA) | Explicit Visa | 2026-11-04 | [View Live](https://visaspaths.com/guides/live-visa-sponsor-employer-checker-2026/) |
-| **VDL Weweler** | Lasser & Samensteller luchtveersystemen | Apeldoorn, Gelderland (NL) | Registered Sponsor | 2026-12-05 | [View Live](https://visaspaths.com/guides/live-visa-sponsor-employer-checker-2026/) |
-| **Ultimate Performance** | Personal Trainer - Amsterdam | Amsterdam, North Holland, NL (NL) | Explicit Visa | 2026-10-28 | [View Live](https://visaspaths.com/guides/live-visa-sponsor-employer-checker-2026/) |
-| **Velenosi&Meredith** | Live Studio Presenter Roles / Multilingual Opportunities Across Europe & UAE | Amsterdam, North Holland, Netherlands (NL) | Explicit Visa | 2026-12-06 | [View Live](https://visaspaths.com/guides/live-visa-sponsor-employer-checker-2026/) |
-| **RAVO Holding BV** | Teamleider Productie | Alkmaar, Noord-Holland, Nederland (NL) | Registered Sponsor | 2026-11-26 | [View Live](https://visaspaths.com/guides/live-visa-sponsor-employer-checker-2026/) |
-| **SAP IT Business Systeme** | Working Student (f/m/d) - Billable Services Category Team  | Walldorf, de (DE) | Verified Active | 2026-11-26 | [View Live](https://visaspaths.com/guides/live-visa-sponsor-employer-checker-2026/) |
-| **HelloFresh** | [DACH MAG] Senior Automatisierungstechniker Schicht (all genders) | Magdeburg, Saxony-Anhalt, Germany (DE) | Verified Active | 2026-11-19 | [View Live](https://visaspaths.com/guides/live-visa-sponsor-employer-checker-2026/) |
-| **Drees & Sommer SE** | Projektleiter (w/m/d) Bahn- und Mobilitätsinfrastruktur | Stuttgart, BW, de (DE) | Verified Active | 2026-11-25 | [View Live](https://visaspaths.com/guides/live-visa-sponsor-employer-checker-2026/) |
-| **The Exploration Company** | Senior Avionics System Engineer - Navigation Sensors | Munich, Germany (DE) | Verified Active | 2026-11-27 | [View Live](https://visaspaths.com/guides/live-visa-sponsor-employer-checker-2026/) |
-| **Forensicare** | Associate Nurse Unit Manager (RPN3) | Fairfield, VIC, AU (AU) | Explicit Visa | 2026-09-12 | [View Live](https://visaspaths.com/guides/live-visa-sponsor-employer-checker-2026/) |
-| **Apiam Animal Health** | Mixed or Small Animal Veterinarian | Warrnambool, Victoria, Australia (AU) | Explicit Visa | 2026-10-28 | [View Live](https://visaspaths.com/guides/live-visa-sponsor-employer-checker-2026/) |
-| **Mediix** | Occupational Therapist - Paediatric Focus | Shepparton, VIC, AU (AU) | Explicit Visa | 2026-11-23 | [View Live](https://visaspaths.com/guides/live-visa-sponsor-employer-checker-2026/) |
-| **Integral Diagnostics** | Radiographer | Launceston-192-196WellingtonSt (AU) | Explicit Visa | 2026-11-11 | [View Live](https://visaspaths.com/guides/live-visa-sponsor-employer-checker-2026/) |
-| **Uniphar Group** | Finance  Graduate | Cross North, Connacht, IRL (IE) | Registered Sponsor | 2026-12-01 | [View Live](https://visaspaths.com/guides/live-visa-sponsor-employer-checker-2026/) |
-| **kaseya** | Solution Specialist - Italian Market  | Dublin, Ireland (IE) | Registered Sponsor | 2026-11-26 | [View Live](https://visaspaths.com/guides/live-visa-sponsor-employer-checker-2026/) |
-| **Workday** | International Tax Manager | Ireland (IE) | Registered Sponsor | 2026-12-05 | [View Live](https://visaspaths.com/guides/live-visa-sponsor-employer-checker-2026/) |
-| **kdm construction ltd** | Painters New Entrant | Ireland (IE) | Registered Sponsor | 2026-12-03 | [View Live](https://visaspaths.com/guides/live-visa-sponsor-employer-checker-2026/) |
-| **BlockTech** | Senior Site Reliability Engineer / Trading Infrastructure / Python/Linux | Singapore (SG) | Verified Active | 2026-11-20 | [View Live](https://visaspaths.com/guides/live-visa-sponsor-employer-checker-2026/) |
-| **Sentient** | Technical Product Manager | Remote - APAC ( Singapore ) (SG) | Verified Active | 2026-11-21 | [View Live](https://visaspaths.com/guides/live-visa-sponsor-employer-checker-2026/) |
-| **Bjak** | Product Manager - AI Investing | Singapore (SG) | Verified Active | 2026-12-02 | [View Live](https://visaspaths.com/guides/live-visa-sponsor-employer-checker-2026/) |
-| **GenScript/ProBio** | Intern - HR Generalist | Singapore (SG) | Verified Active | 2026-11-16 | [View Live](https://visaspaths.com/guides/live-visa-sponsor-employer-checker-2026/) |
-| **Fulton Hogan** | Truck Driver | Cromwell (NZ) | Registered Sponsor | 2026-12-04 | [View Live](https://visaspaths.com/guides/live-visa-sponsor-employer-checker-2026/) |
-| **FMI Building Innovation** | Warehouse Worker - Accessories | Auckland (NZ) | Registered Sponsor | 2026-11-18 | [View Live](https://visaspaths.com/guides/live-visa-sponsor-employer-checker-2026/) |
-| **Buller District Council** | Visual Communications Officer | Westport, West Coast, NZL (NZ) | Registered Sponsor | 2026-12-02 | [View Live](https://visaspaths.com/guides/live-visa-sponsor-employer-checker-2026/) |
-| **Vector Limited** | Electricity Operations Controller (multiple positions) | Auckland, Auckland, nz (NZ) | Registered Sponsor | 2026-11-12 | [View Live](https://visaspaths.com/guides/live-visa-sponsor-employer-checker-2026/) |
-| **Swiss Medical Network** | Chef/fe de clinique  | Moutier, JU, ch (CH) | Verified Active | 2026-12-01 | [View Live](https://visaspaths.com/guides/live-visa-sponsor-employer-checker-2026/) |
-| **Lyceum** | Customer Support, GPU Infrastructure | Zürich (CH) | Verified Active | 2026-11-30 | [View Live](https://visaspaths.com/guides/live-visa-sponsor-employer-checker-2026/) |
-| **Variosystems AG** | Facility Technician (m/f/d)  | Steinach, ch (CH) | Verified Active | 2026-12-03 | [View Live](https://visaspaths.com/guides/live-visa-sponsor-employer-checker-2026/) |
-| **Pwc** | Director Customer Technology Consulting | Zürich (CH) | Explicit Visa | 2026-12-03 | [View Live](https://visaspaths.com/guides/live-visa-sponsor-employer-checker-2026/) |
+| **LS Tractor** | General Affairs & Administrative Specialist | Raleigh, NC, US (US) | Explicit Visa | 2026-12-04 | [View Live](https://visaspaths.com/visa-jobs/) |
+| **Gentle Dental** | Dentist | Gentle Dental Lakewood, Lakewood, WA, United States (US) | Explicit Visa | 2026-11-20 | [View Live](https://visaspaths.com/visa-jobs/) |
+| **QuickIntell** | Sales Executive, Healthcare Revenue Cycle Management (Commission Only) | Middletown (US) | Explicit Visa | 2026-11-23 | [View Live](https://visaspaths.com/visa-jobs/) |
+| **Sky Lakes** | Urologist (MD/DO) - Full Time | Klamath Falls, OR, United States (US) | Explicit Visa | 2026-11-05 | [View Live](https://visaspaths.com/visa-jobs/) |
+| **IVC** | Veterinary Internship - Internal Medicine | Manchester, Lancashire, England (GB) | Explicit Visa | 2026-10-27 | [View Live](https://visaspaths.com/visa-jobs/) |
+| **Wayve** | Software Engineer, AI Libraries  | London, United Kingdom (GB) | Explicit Visa | 2026-10-05 | [View Live](https://visaspaths.com/visa-jobs/) |
+| **TTP** | Mechanical Engineering Consultant - Energy & Process Technologies  | Cambridge, England, gb (GB) | Explicit Visa | 2026-11-13 | [View Live](https://visaspaths.com/visa-jobs/) |
+| **3H Partners** | Strategy Consultant - French Proficiency | London, England, gb (GB) | Explicit Visa | 2026-11-16 | [View Live](https://visaspaths.com/visa-jobs/) |
+| **Shabatura Farms Ltd.** | Field-grown crop farm labourer - harvesting | Windham Centre (ON) (CA) | Explicit Visa | 2026-10-27 | [View Live](https://visaspaths.com/visa-jobs/) |
+| **Paskal Cattle Corporation** | beef cattle farm worker | 201052 HWY 25 (AB) (CA) | Explicit Visa | 2026-10-19 | [View Live](https://visaspaths.com/visa-jobs/) |
+| **J & J Farms Ltd.** | general labourer - farm | Abbotsford (BC) (CA) | Explicit Visa | 2026-10-21 | [View Live](https://visaspaths.com/visa-jobs/) |
+| **Chicken Little Farm inc** | general farm worker - livestock | St. Isidore (ON) (CA) | Explicit Visa | 2026-11-04 | [View Live](https://visaspaths.com/visa-jobs/) |
+| **VDL Weweler** | Lasser & Samensteller luchtveersystemen | Apeldoorn, Gelderland (NL) | Registered Sponsor | 2026-12-05 | [View Live](https://visaspaths.com/visa-jobs/) |
+| **Ultimate Performance** | Personal Trainer - Amsterdam | Amsterdam, North Holland, NL (NL) | Explicit Visa | 2026-10-28 | [View Live](https://visaspaths.com/visa-jobs/) |
+| **Velenosi&Meredith** | Live Studio Presenter Roles / Multilingual Opportunities Across Europe & UAE | Amsterdam, North Holland, Netherlands (NL) | Explicit Visa | 2026-12-06 | [View Live](https://visaspaths.com/visa-jobs/) |
+| **RAVO Holding BV** | Teamleider Productie | Alkmaar, Noord-Holland, Nederland (NL) | Registered Sponsor | 2026-11-26 | [View Live](https://visaspaths.com/visa-jobs/) |
+| **SAP IT Business Systeme** | Working Student (f/m/d) - Billable Services Category Team  | Walldorf, de (DE) | Verified Active | 2026-11-26 | [View Live](https://visaspaths.com/visa-jobs/) |
+| **HelloFresh** | [DACH MAG] Senior Automatisierungstechniker Schicht (all genders) | Magdeburg, Saxony-Anhalt, Germany (DE) | Verified Active | 2026-11-19 | [View Live](https://visaspaths.com/visa-jobs/) |
+| **Drees & Sommer SE** | Projektleiter (w/m/d) Bahn- und Mobilitätsinfrastruktur | Stuttgart, BW, de (DE) | Verified Active | 2026-11-25 | [View Live](https://visaspaths.com/visa-jobs/) |
+| **The Exploration Company** | Senior Avionics System Engineer - Navigation Sensors | Munich, Germany (DE) | Verified Active | 2026-11-27 | [View Live](https://visaspaths.com/visa-jobs/) |
+| **Forensicare** | Associate Nurse Unit Manager (RPN3) | Fairfield, VIC, AU (AU) | Explicit Visa | 2026-09-12 | [View Live](https://visaspaths.com/visa-jobs/) |
+| **Apiam Animal Health** | Mixed or Small Animal Veterinarian | Warrnambool, Victoria, Australia (AU) | Explicit Visa | 2026-10-28 | [View Live](https://visaspaths.com/visa-jobs/) |
+| **Mediix** | Occupational Therapist - Paediatric Focus | Shepparton, VIC, AU (AU) | Explicit Visa | 2026-11-23 | [View Live](https://visaspaths.com/visa-jobs/) |
+| **Integral Diagnostics** | Radiographer | Launceston-192-196WellingtonSt (AU) | Explicit Visa | 2026-11-11 | [View Live](https://visaspaths.com/visa-jobs/) |
+| **Uniphar Group** | Finance  Graduate | Cross North, Connacht, IRL (IE) | Registered Sponsor | 2026-12-01 | [View Live](https://visaspaths.com/visa-jobs/) |
+| **kaseya** | Solution Specialist - Italian Market  | Dublin, Ireland (IE) | Registered Sponsor | 2026-11-26 | [View Live](https://visaspaths.com/visa-jobs/) |
+| **Workday** | International Tax Manager | Ireland (IE) | Registered Sponsor | 2026-12-05 | [View Live](https://visaspaths.com/visa-jobs/) |
+| **kdm construction ltd** | Painters New Entrant | Ireland (IE) | Registered Sponsor | 2026-12-03 | [View Live](https://visaspaths.com/visa-jobs/) |
+| **BlockTech** | Senior Site Reliability Engineer / Trading Infrastructure / Python/Linux | Singapore (SG) | Verified Active | 2026-11-20 | [View Live](https://visaspaths.com/visa-jobs/) |
+| **Sentient** | Technical Product Manager | Remote - APAC ( Singapore ) (SG) | Verified Active | 2026-11-21 | [View Live](https://visaspaths.com/visa-jobs/) |
+| **Bjak** | Product Manager - AI Investing | Singapore (SG) | Verified Active | 2026-12-02 | [View Live](https://visaspaths.com/visa-jobs/) |
+| **GenScript/ProBio** | Intern - HR Generalist | Singapore (SG) | Verified Active | 2026-11-16 | [View Live](https://visaspaths.com/visa-jobs/) |
+| **Fulton Hogan** | Truck Driver | Cromwell (NZ) | Registered Sponsor | 2026-12-04 | [View Live](https://visaspaths.com/visa-jobs/) |
+| **FMI Building Innovation** | Warehouse Worker - Accessories | Auckland (NZ) | Registered Sponsor | 2026-11-18 | [View Live](https://visaspaths.com/visa-jobs/) |
+| **Buller District Council** | Visual Communications Officer | Westport, West Coast, NZL (NZ) | Registered Sponsor | 2026-12-02 | [View Live](https://visaspaths.com/visa-jobs/) |
+| **Vector Limited** | Electricity Operations Controller (multiple positions) | Auckland, Auckland, nz (NZ) | Registered Sponsor | 2026-11-12 | [View Live](https://visaspaths.com/visa-jobs/) |
+| **Swiss Medical Network** | Chef/fe de clinique  | Moutier, JU, ch (CH) | Verified Active | 2026-12-01 | [View Live](https://visaspaths.com/visa-jobs/) |
+| **Lyceum** | Customer Support, GPU Infrastructure | Zürich (CH) | Verified Active | 2026-11-30 | [View Live](https://visaspaths.com/visa-jobs/) |
+| **Variosystems AG** | Facility Technician (m/f/d)  | Steinach, ch (CH) | Verified Active | 2026-12-03 | [View Live](https://visaspaths.com/visa-jobs/) |
+| **Pwc** | Director Customer Technology Consulting | Zürich (CH) | Explicit Visa | 2026-12-03 | [View Live](https://visaspaths.com/visa-jobs/) |
 
 ---
 
@@ -119,7 +119,7 @@ Open empirical labor-market benchmark by **[VisaPath](https://visaspaths.com/en/
 
 ## Free Zero-Login Interactive Tools (No Account Needed)
 
-- **Search Live Visa-Sponsoring Jobs & Active Sponsors (Zero Login):** [visaspaths.com/guides/live-visa-sponsor-employer-checker-2026/](https://visaspaths.com/guides/live-visa-sponsor-employer-checker-2026/)
+- **Search Live Visa-Sponsoring Jobs & Active Sponsors (Zero Login):** [visaspaths.com/guides/live-visa-sponsor-employer-checker-2026/](https://visaspaths.com/visa-jobs/)
 - **Free Browser ATS Resume & Visa Trap Checker (No Signup):** [visaspaths.com/guides/free-ats-resume-checker-visa-jobs/](https://visaspaths.com/guides/free-ats-resume-checker-visa-jobs/)
 - **2026 Work Visa Salary Threshold & Net Take-Home Pay Calculator (9 Countries):** [visaspaths.com/guides/work-visa-net-salary-threshold-calculator-2026/](https://visaspaths.com/guides/work-visa-net-salary-threshold-calculator-2026/)
 - **Full 2026 Global Data Report (`n = 8,778,187`):** [visaspaths.com/guides/2026-global-visa-sponsorship-ghost-job-data-report/](https://visaspaths.com/guides/2026-global-visa-sponsorship-ghost-job-data-report/)
