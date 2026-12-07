@@ -1,7 +1,7 @@
 # Global Visa Sponsorship Hiring & Hidden-Rejection Index (2026 Open Dataset)
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
-[![Updated](https://img.shields.io/badge/Snapshot-2026-12-06-0b6b4d.svg)](https://visaspaths.com/guides/2026-global-visa-sponsorship-ghost-job-data-report/)
+[![Updated](https://img.shields.io/badge/Snapshot-2026-12-07-0b6b4d.svg)](https://visaspaths.com/guides/2026-global-visa-sponsorship-ghost-job-data-report/)
 
 Open empirical labor-market benchmark by **[VisaPath](https://visaspaths.com/en/)** auditing **8,778,187 live employer job postings** across **101 hiring sources**, cross-matched against **419,918 officially registered visa sponsor entities** (UK Home Office, US DOL/USCIS H-1B, Netherlands IND, Canada LMIA, Australia 482, Ireland, and New Zealand AEWV).
 
@@ -58,7 +58,7 @@ Open empirical labor-market benchmark by **[VisaPath](https://visaspaths.com/en/
 
 ---
 
-## Daily Sample: 40 Live Visa-Sponsoring Openings (2026-12-06)
+## Daily Sample: 40 Live Visa-Sponsoring Openings (2026-12-07)
 
 > Automatically refreshed daily. Search all **8,778,187 live direct-ATS openings & 10-country registered visa sponsors (zero login)** at **[visaspaths.com/visa-jobs/](https://visaspaths.com/visa-jobs/)** or check sponsor licences at **[live-visa-sponsor-employer-checker-2026](https://visaspaths.com/guides/live-visa-sponsor-employer-checker-2026/)**.
 
@@ -78,7 +78,7 @@ Open empirical labor-market benchmark by **[VisaPath](https://visaspaths.com/en/
 | **Chicken Little Farm inc** | general farm worker - livestock | St. Isidore (ON) (CA) | Explicit Visa | 2026-11-04 | [View Live](https://visaspaths.com/visa-jobs/) |
 | **VDL Weweler** | Lasser & Samensteller luchtveersystemen | Apeldoorn, Gelderland (NL) | Registered Sponsor | 2026-12-05 | [View Live](https://visaspaths.com/visa-jobs/) |
 | **Ultimate Performance** | Personal Trainer - Amsterdam | Amsterdam, North Holland, NL (NL) | Explicit Visa | 2026-10-28 | [View Live](https://visaspaths.com/visa-jobs/) |
-| **Velenosi&Meredith** | Live Studio Presenter Roles / Multilingual Opportunities Across Europe & UAE | Amsterdam, North Holland, Netherlands (NL) | Explicit Visa | 2026-12-06 | [View Live](https://visaspaths.com/visa-jobs/) |
+| **Velenosi&Meredith** | Live Studio Presenter Roles / Multilingual Opportunities Across Europe & UAE | Amsterdam, North Holland, Netherlands (NL) | Explicit Visa | 2026-12-07 | [View Live](https://visaspaths.com/visa-jobs/) |
 | **RAVO Holding BV** | Teamleider Productie | Alkmaar, Noord-Holland, Nederland (NL) | Registered Sponsor | 2026-11-26 | [View Live](https://visaspaths.com/visa-jobs/) |
 | **SAP IT Business Systeme** | Working Student (f/m/d) - Billable Services Category Team  | Walldorf, de (DE) | Verified Active | 2026-11-26 | [View Live](https://visaspaths.com/visa-jobs/) |
 | **HelloFresh** | [DACH MAG] Senior Automatisierungstechniker Schicht (all genders) | Magdeburg, Saxony-Anhalt, Germany (DE) | Verified Active | 2026-11-19 | [View Live](https://visaspaths.com/visa-jobs/) |
