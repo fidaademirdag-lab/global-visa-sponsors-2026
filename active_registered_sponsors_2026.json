@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-08",
   "note": "Representative Top 500 active sponsors across 10 countries (raw ATS endpoints intentionally omitted). Browse full searchable directory at https://visaspaths.com/visa-jobs/",
   "count": 500,
   "employers": [
@@ -26,8 +26,8 @@
       "country_iso": "GB",
       "country_name": "United Kingdom",
       "verification_basis": "Explicit Visa Stated + Register",
-      "live_open_jobs": 83,
-      "explicit_visa_jobs": 83,
+      "live_open_jobs": 84,
+      "explicit_visa_jobs": 84,
       "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
     },
     {
@@ -37,6 +37,15 @@
       "verification_basis": "Explicit Visa Stated + Register",
       "live_open_jobs": 80,
       "explicit_visa_jobs": 80,
+      "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
+    },
+    {
+      "employer_name": "True Talent Solutions Partners",
+      "country_iso": "US",
+      "country_name": "United States",
+      "verification_basis": "Explicit Visa Stated + Register",
+      "live_open_jobs": 77,
+      "explicit_visa_jobs": 77,
       "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
     },
     {
@@ -103,6 +112,15 @@
       "visapath_lookup_url": "https://visaspaths.com/guides/sponsor-de-helsing/"
     },
     {
+      "employer_name": "Clera",
+      "country_iso": "US",
+      "country_name": "United States",
+      "verification_basis": "Explicit Visa Stated + Register",
+      "live_open_jobs": 48,
+      "explicit_visa_jobs": 48,
+      "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
+    },
+    {
       "employer_name": "Arc Boat Company",
       "country_iso": "US",
       "country_name": "United States",
@@ -116,7 +134,7 @@
       "country_iso": "GB",
       "country_name": "United Kingdom",
       "verification_basis": "Explicit Visa Stated + Register",
-      "live_open_jobs": 207,
+      "live_open_jobs": 197,
       "explicit_visa_jobs": 45,
       "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
     },
@@ -134,7 +152,7 @@
       "country_iso": "GB",
       "country_name": "United Kingdom",
       "verification_basis": "Official Register + Verified Live Hiring",
-      "live_open_jobs": 56,
+      "live_open_jobs": 57,
       "explicit_visa_jobs": 44,
       "visapath_lookup_url": "https://visaspaths.com/guides/sponsor-gb-anthropic/"
     },
@@ -152,7 +170,7 @@
       "country_iso": "US",
       "country_name": "United States",
       "verification_basis": "Explicit Visa Stated + Register",
-      "live_open_jobs": 172,
+      "live_open_jobs": 173,
       "explicit_visa_jobs": 39,
       "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
     },
@@ -193,30 +211,12 @@
       "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
     },
     {
-      "employer_name": "Clera",
-      "country_iso": "US",
-      "country_name": "United States",
-      "verification_basis": "Explicit Visa Stated + Register",
-      "live_open_jobs": 32,
-      "explicit_visa_jobs": 32,
-      "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
-    },
-    {
       "employer_name": "Eastman Chemical",
       "country_iso": "US",
       "country_name": "United States",
       "verification_basis": "Explicit Visa Stated + Register",
-      "live_open_jobs": 32,
-      "explicit_visa_jobs": 32,
-      "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
-    },
-    {
-      "employer_name": "Solcoa Industries",
-      "country_iso": "US",
-      "country_name": "United States",
-      "verification_basis": "Explicit Visa Stated + Register",
-      "live_open_jobs": 29,
-      "explicit_visa_jobs": 29,
+      "live_open_jobs": 31,
+      "explicit_visa_jobs": 31,
       "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
     },
     {
@@ -229,21 +229,21 @@
       "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
     },
     {
+      "employer_name": "Solcoa Industries",
+      "country_iso": "US",
+      "country_name": "United States",
+      "verification_basis": "Explicit Visa Stated + Register",
+      "live_open_jobs": 27,
+      "explicit_visa_jobs": 27,
+      "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
+    },
+    {
       "employer_name": "MedStar Health",
       "country_iso": "US",
       "country_name": "United States",
       "verification_basis": "Explicit Visa Stated + Register",
-      "live_open_jobs": 1257,
+      "live_open_jobs": 1260,
       "explicit_visa_jobs": 26,
-      "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
-    },
-    {
-      "employer_name": "Early Warning",
-      "country_iso": "US",
-      "country_name": "United States",
-      "verification_basis": "Explicit Visa Stated + Register",
-      "live_open_jobs": 25,
-      "explicit_visa_jobs": 25,
       "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
     },
     {
@@ -256,15 +256,6 @@
       "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
     },
     {
-      "employer_name": "yqn",
-      "country_iso": "US",
-      "country_name": "United States",
-      "verification_basis": "Explicit Visa Stated + Register",
-      "live_open_jobs": 24,
-      "explicit_visa_jobs": 24,
-      "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
-    },
-    {
       "employer_name": "OpenAI",
       "country_iso": "US",
       "country_name": "United States",
@@ -272,6 +263,15 @@
       "live_open_jobs": 60,
       "explicit_visa_jobs": 23,
       "visapath_lookup_url": "https://visaspaths.com/guides/sponsor-us-openai/"
+    },
+    {
+      "employer_name": "Early Warning",
+      "country_iso": "US",
+      "country_name": "United States",
+      "verification_basis": "Explicit Visa Stated + Register",
+      "live_open_jobs": 23,
+      "explicit_visa_jobs": 23,
+      "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
     },
     {
       "employer_name": "Bassett Healthcare Network",
@@ -332,8 +332,8 @@
       "country_iso": "US",
       "country_name": "United States",
       "verification_basis": "Explicit Visa Stated + Register",
-      "live_open_jobs": 21,
-      "explicit_visa_jobs": 21,
+      "live_open_jobs": 20,
+      "explicit_visa_jobs": 20,
       "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
     },
     {
@@ -391,24 +391,6 @@
       "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
     },
     {
-      "employer_name": "Wafer",
-      "country_iso": "US",
-      "country_name": "United States",
-      "verification_basis": "Explicit Visa Stated + Register",
-      "live_open_jobs": 18,
-      "explicit_visa_jobs": 18,
-      "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
-    },
-    {
-      "employer_name": "specialty1",
-      "country_iso": "US",
-      "country_name": "United States",
-      "verification_basis": "Explicit Visa Stated + Register",
-      "live_open_jobs": 18,
-      "explicit_visa_jobs": 18,
-      "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
-    },
-    {
       "employer_name": "Capable Labs",
       "country_iso": "US",
       "country_name": "United States",
@@ -443,6 +425,15 @@
       "live_open_jobs": 17,
       "explicit_visa_jobs": 15,
       "visapath_lookup_url": "https://visaspaths.com/guides/sponsor-de-n26/"
+    },
+    {
+      "employer_name": "Wafer",
+      "country_iso": "US",
+      "country_name": "United States",
+      "verification_basis": "Explicit Visa Stated + Register",
+      "live_open_jobs": 15,
+      "explicit_visa_jobs": 15,
+      "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
     },
     {
       "employer_name": "HelloFresh",
@@ -508,15 +499,6 @@
       "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
     },
     {
-      "employer_name": "Callosum",
-      "country_iso": "GB",
-      "country_name": "United Kingdom",
-      "verification_basis": "Explicit Visa Stated + Register",
-      "live_open_jobs": 19,
-      "explicit_visa_jobs": 12,
-      "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
-    },
-    {
       "employer_name": "Aspen Dental",
       "country_iso": "US",
       "country_name": "United States",
@@ -527,6 +509,15 @@
     },
     {
       "employer_name": "Mercy",
+      "country_iso": "US",
+      "country_name": "United States",
+      "verification_basis": "Explicit Visa Stated + Register",
+      "live_open_jobs": 12,
+      "explicit_visa_jobs": 12,
+      "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
+    },
+    {
+      "employer_name": "Profound",
       "country_iso": "US",
       "country_name": "United States",
       "verification_basis": "Explicit Visa Stated + Register",
@@ -548,7 +539,7 @@
       "country_iso": "US",
       "country_name": "United States",
       "verification_basis": "Explicit Visa Stated + Register",
-      "live_open_jobs": 256,
+      "live_open_jobs": 254,
       "explicit_visa_jobs": 11,
       "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
     },
@@ -580,6 +571,15 @@
       "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
     },
     {
+      "employer_name": "Clera",
+      "country_iso": "SG",
+      "country_name": "Singapore",
+      "verification_basis": "Explicit Visa Stated + Register",
+      "live_open_jobs": 11,
+      "explicit_visa_jobs": 11,
+      "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
+    },
+    {
       "employer_name": "Artie",
       "country_iso": "US",
       "country_name": "United States",
@@ -596,6 +596,15 @@
       "live_open_jobs": 25,
       "explicit_visa_jobs": 10,
       "visapath_lookup_url": "https://visaspaths.com/guides/sponsor-ie-openai/"
+    },
+    {
+      "employer_name": "Callosum",
+      "country_iso": "GB",
+      "country_name": "United Kingdom",
+      "verification_basis": "Explicit Visa Stated + Register",
+      "live_open_jobs": 15,
+      "explicit_visa_jobs": 10,
+      "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
     },
     {
       "employer_name": "Integral Diagnostics",
@@ -625,15 +634,6 @@
       "visapath_lookup_url": "https://visaspaths.com/guides/sponsor-sg-anthropic/"
     },
     {
-      "employer_name": "OSF HealthCare",
-      "country_iso": "US",
-      "country_name": "United States",
-      "verification_basis": "Explicit Visa Stated + Register",
-      "live_open_jobs": 10,
-      "explicit_visa_jobs": 10,
-      "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
-    },
-    {
       "employer_name": "Egug",
       "country_iso": "US",
       "country_name": "United States",
@@ -652,6 +652,15 @@
       "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
     },
     {
+      "employer_name": "OSF HealthCare",
+      "country_iso": "US",
+      "country_name": "United States",
+      "verification_basis": "Explicit Visa Stated + Register",
+      "live_open_jobs": 9,
+      "explicit_visa_jobs": 9,
+      "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
+    },
+    {
       "employer_name": "Raydar",
       "country_iso": "US",
       "country_name": "United States",
@@ -662,6 +671,15 @@
     },
     {
       "employer_name": "Resmed",
+      "country_iso": "US",
+      "country_name": "United States",
+      "verification_basis": "Explicit Visa Stated + Register",
+      "live_open_jobs": 9,
+      "explicit_visa_jobs": 9,
+      "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
+    },
+    {
+      "employer_name": "Spellbrush",
       "country_iso": "US",
       "country_name": "United States",
       "verification_basis": "Explicit Visa Stated + Register",
@@ -697,6 +715,15 @@
       "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
     },
     {
+      "employer_name": "Deducta",
+      "country_iso": "GB",
+      "country_name": "United Kingdom",
+      "verification_basis": "Explicit Visa Stated + Register",
+      "live_open_jobs": 8,
+      "explicit_visa_jobs": 8,
+      "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
+    },
+    {
       "employer_name": "Centra Health",
       "country_iso": "US",
       "country_name": "United States",
@@ -724,6 +751,15 @@
       "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
     },
     {
+      "employer_name": "Great Falls Hospital",
+      "country_iso": "US",
+      "country_name": "United States",
+      "verification_basis": "Explicit Visa Stated + Register",
+      "live_open_jobs": 8,
+      "explicit_visa_jobs": 8,
+      "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
+    },
+    {
       "employer_name": "Ochsner Health (OchsnerLSUHealthSystemNL)",
       "country_iso": "US",
       "country_name": "United States",
@@ -733,7 +769,7 @@
       "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
     },
     {
-      "employer_name": "Preference Model",
+      "employer_name": "ProSidian Consulting, LLC",
       "country_iso": "US",
       "country_name": "United States",
       "verification_basis": "Explicit Visa Stated + Register",
@@ -742,7 +778,7 @@
       "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
     },
     {
-      "employer_name": "ProSidian Consulting, LLC",
+      "employer_name": "affiliates-commonspirit",
       "country_iso": "US",
       "country_name": "United States",
       "verification_basis": "Explicit Visa Stated + Register",
@@ -787,15 +823,6 @@
       "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
     },
     {
-      "employer_name": "Clera",
-      "country_iso": "SG",
-      "country_name": "Singapore",
-      "verification_basis": "Explicit Visa Stated + Register",
-      "live_open_jobs": 7,
-      "explicit_visa_jobs": 7,
-      "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
-    },
-    {
       "employer_name": "EQL Tech",
       "country_iso": "US",
       "country_name": "United States",
@@ -815,15 +842,6 @@
     },
     {
       "employer_name": "Jobgether",
-      "country_iso": "US",
-      "country_name": "United States",
-      "verification_basis": "Explicit Visa Stated + Register",
-      "live_open_jobs": 7,
-      "explicit_visa_jobs": 7,
-      "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
-    },
-    {
-      "employer_name": "Profound",
       "country_iso": "US",
       "country_name": "United States",
       "verification_basis": "Explicit Visa Stated + Register",
@@ -886,6 +904,15 @@
       "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
     },
     {
+      "employer_name": "Clera",
+      "country_iso": "DE",
+      "country_name": "Germany",
+      "verification_basis": "Explicit Visa Stated + Register",
+      "live_open_jobs": 6,
+      "explicit_visa_jobs": 6,
+      "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
+    },
+    {
       "employer_name": "DHD Consulting",
       "country_iso": "US",
       "country_name": "United States",
@@ -922,6 +949,15 @@
       "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
     },
     {
+      "employer_name": "Oktopost",
+      "country_iso": "US",
+      "country_name": "United States",
+      "verification_basis": "Explicit Visa Stated + Register",
+      "live_open_jobs": 6,
+      "explicit_visa_jobs": 6,
+      "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
+    },
+    {
       "employer_name": "OpenArt AI",
       "country_iso": "US",
       "country_name": "United States",
@@ -932,6 +968,15 @@
     },
     {
       "employer_name": "Prachub",
+      "country_iso": "US",
+      "country_name": "United States",
+      "verification_basis": "Explicit Visa Stated + Register",
+      "live_open_jobs": 6,
+      "explicit_visa_jobs": 6,
+      "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
+    },
+    {
+      "employer_name": "Preference Model",
       "country_iso": "US",
       "country_name": "United States",
       "verification_basis": "Explicit Visa Stated + Register",
@@ -980,7 +1025,7 @@
       "country_iso": "US",
       "country_name": "United States",
       "verification_basis": "Explicit Visa Stated + Register",
-      "live_open_jobs": 54,
+      "live_open_jobs": 53,
       "explicit_visa_jobs": 5,
       "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
     },
@@ -989,7 +1034,7 @@
       "country_iso": "GB",
       "country_name": "United Kingdom",
       "verification_basis": "Explicit Visa Stated + Register",
-      "live_open_jobs": 19,
+      "live_open_jobs": 18,
       "explicit_visa_jobs": 5,
       "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
     },
@@ -1201,15 +1246,6 @@
       "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
     },
     {
-      "employer_name": "Poesis Inc.",
-      "country_iso": "US",
-      "country_name": "United States",
-      "verification_basis": "Explicit Visa Stated + Register",
-      "live_open_jobs": 5,
-      "explicit_visa_jobs": 5,
-      "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
-    },
-    {
       "employer_name": "Purple Cow Recruiting",
       "country_iso": "US",
       "country_name": "United States",
@@ -1237,20 +1273,11 @@
       "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
     },
     {
-      "employer_name": "WSU",
-      "country_iso": "US",
-      "country_name": "United States",
-      "verification_basis": "Explicit Visa Stated + Register",
-      "live_open_jobs": 5,
-      "explicit_visa_jobs": 5,
-      "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
-    },
-    {
       "employer_name": "Salesforce",
       "country_iso": "US",
       "country_name": "United States",
       "verification_basis": "Explicit Visa Stated + Register",
-      "live_open_jobs": 870,
+      "live_open_jobs": 848,
       "explicit_visa_jobs": 4,
       "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
     },
@@ -1268,9 +1295,18 @@
       "country_iso": "NZ",
       "country_name": "New Zealand",
       "verification_basis": "Verified Active Direct Hiring",
-      "live_open_jobs": 118,
+      "live_open_jobs": 116,
       "explicit_visa_jobs": 4,
       "visapath_lookup_url": "https://visaspaths.com/guides/sponsor-nz-halter/"
+    },
+    {
+      "employer_name": "General Dynamics Information Technology",
+      "country_iso": "US",
+      "country_name": "United States",
+      "verification_basis": "Explicit Visa Stated + Register",
+      "live_open_jobs": 68,
+      "explicit_visa_jobs": 4,
+      "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
     },
     {
       "employer_name": "MongoDB",
@@ -1280,15 +1316,6 @@
       "live_open_jobs": 60,
       "explicit_visa_jobs": 4,
       "visapath_lookup_url": "https://visaspaths.com/guides/sponsor-us-mongodb/"
-    },
-    {
-      "employer_name": "General Dynamics Information Technology",
-      "country_iso": "US",
-      "country_name": "United States",
-      "verification_basis": "Explicit Visa Stated + Register",
-      "live_open_jobs": 59,
-      "explicit_visa_jobs": 4,
-      "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
     },
     {
       "employer_name": "SumUp",
@@ -1305,6 +1332,15 @@
       "country_name": "United States",
       "verification_basis": "Explicit Visa Stated + Register",
       "live_open_jobs": 12,
+      "explicit_visa_jobs": 4,
+      "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
+    },
+    {
+      "employer_name": "STRATOS Technologies",
+      "country_iso": "GB",
+      "country_name": "United Kingdom",
+      "verification_basis": "Explicit Visa Stated + Register",
+      "live_open_jobs": 6,
       "explicit_visa_jobs": 4,
       "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
     },
@@ -1426,25 +1462,16 @@
       "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
     },
     {
+      "employer_name": "Lightwheel Limited",
+      "country_iso": "US",
+      "country_name": "United States",
+      "verification_basis": "Explicit Visa Stated + Register",
+      "live_open_jobs": 4,
+      "explicit_visa_jobs": 4,
+      "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
+    },
+    {
       "employer_name": "Marengo",
-      "country_iso": "US",
-      "country_name": "United States",
-      "verification_basis": "Explicit Visa Stated + Register",
-      "live_open_jobs": 4,
-      "explicit_visa_jobs": 4,
-      "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
-    },
-    {
-      "employer_name": "Merciv",
-      "country_iso": "US",
-      "country_name": "United States",
-      "verification_basis": "Explicit Visa Stated + Register",
-      "live_open_jobs": 4,
-      "explicit_visa_jobs": 4,
-      "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
-    },
-    {
-      "employer_name": "Morgan Pinnacle Group",
       "country_iso": "US",
       "country_name": "United States",
       "verification_basis": "Explicit Visa Stated + Register",
@@ -1573,15 +1600,6 @@
       "employer_name": "Private household",
       "country_iso": "CA",
       "country_name": "Canada",
-      "verification_basis": "Explicit Visa Stated + Register",
-      "live_open_jobs": 3,
-      "explicit_visa_jobs": 3,
-      "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
-    },
-    {
-      "employer_name": "Clera",
-      "country_iso": "DE",
-      "country_name": "Germany",
       "verification_basis": "Explicit Visa Stated + Register",
       "live_open_jobs": 3,
       "explicit_visa_jobs": 3,
@@ -1768,15 +1786,6 @@
       "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
     },
     {
-      "employer_name": "Battlefield Equipment Rental",
-      "country_iso": "CA",
-      "country_name": "Canada",
-      "verification_basis": "Explicit Visa Stated + Register",
-      "live_open_jobs": 2,
-      "explicit_visa_jobs": 2,
-      "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
-    },
-    {
       "employer_name": "Burnaby Lake Greenhouses Ltd.",
       "country_iso": "CA",
       "country_name": "Canada",
@@ -1877,6 +1886,15 @@
     },
     {
       "employer_name": "Thrive Honey",
+      "country_iso": "CA",
+      "country_name": "Canada",
+      "verification_basis": "Explicit Visa Stated + Register",
+      "live_open_jobs": 2,
+      "explicit_visa_jobs": 2,
+      "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
+    },
+    {
+      "employer_name": "True Talent Solutions Partners",
       "country_iso": "CA",
       "country_name": "Canada",
       "verification_basis": "Explicit Visa Stated + Register",
@@ -2020,6 +2038,15 @@
       "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
     },
     {
+      "employer_name": "Oktopost",
+      "country_iso": "GB",
+      "country_name": "United Kingdom",
+      "verification_basis": "Explicit Visa Stated + Register",
+      "live_open_jobs": 2,
+      "explicit_visa_jobs": 2,
+      "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
+    },
+    {
       "employer_name": "PepsiCo",
       "country_iso": "GB",
       "country_name": "United Kingdom",
@@ -2132,7 +2159,7 @@
       "country_iso": "GB",
       "country_name": "United Kingdom",
       "verification_basis": "Explicit Visa Stated + Register",
-      "live_open_jobs": 124,
+      "live_open_jobs": 123,
       "explicit_visa_jobs": 1,
       "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
     },
@@ -2195,7 +2222,7 @@
       "country_iso": "NL",
       "country_name": "Netherlands",
       "verification_basis": "Official Register + Verified Live Hiring",
-      "live_open_jobs": 27,
+      "live_open_jobs": 26,
       "explicit_visa_jobs": 1,
       "visapath_lookup_url": "https://visaspaths.com/guides/sponsor-nl-mollie/"
     },
@@ -2252,15 +2279,6 @@
       "live_open_jobs": 15,
       "explicit_visa_jobs": 1,
       "visapath_lookup_url": "https://visaspaths.com/guides/sponsor-nl-keune-haircosmetics-manufacturing-b-v/"
-    },
-    {
-      "employer_name": "Emcon Services Inc.",
-      "country_iso": "CA",
-      "country_name": "Canada",
-      "verification_basis": "Explicit Visa Stated + Register",
-      "live_open_jobs": 13,
-      "explicit_visa_jobs": 1,
-      "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
     },
     {
       "employer_name": "MongoDB",
@@ -2326,15 +2344,6 @@
       "visapath_lookup_url": "https://visaspaths.com/guides/sponsor-nl-shypple/"
     },
     {
-      "employer_name": "Barrette-Chapais Ltée",
-      "country_iso": "CA",
-      "country_name": "Canada",
-      "verification_basis": "Explicit Visa Stated + Register",
-      "live_open_jobs": 3,
-      "explicit_visa_jobs": 1,
-      "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
-    },
-    {
       "employer_name": "Mucci Farms",
       "country_iso": "CA",
       "country_name": "Canada",
@@ -2353,7 +2362,7 @@
       "visapath_lookup_url": "https://visaspaths.com/guides/sponsor-gb-limbic/"
     },
     {
-      "employer_name": "Riplo Limited",
+      "employer_name": "Tracebit",
       "country_iso": "GB",
       "country_name": "United Kingdom",
       "verification_basis": "Explicit Visa Stated + Register",
@@ -2362,11 +2371,11 @@
       "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
     },
     {
-      "employer_name": "Tracebit",
-      "country_iso": "GB",
-      "country_name": "United Kingdom",
+      "employer_name": "Barrette-Chapais Ltée",
+      "country_iso": "CA",
+      "country_name": "Canada",
       "verification_basis": "Explicit Visa Stated + Register",
-      "live_open_jobs": 3,
+      "live_open_jobs": 2,
       "explicit_visa_jobs": 1,
       "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
     },
@@ -2390,15 +2399,6 @@
     },
     {
       "employer_name": "Pure Flavor Farms LP",
-      "country_iso": "CA",
-      "country_name": "Canada",
-      "verification_basis": "Explicit Visa Stated + Register",
-      "live_open_jobs": 2,
-      "explicit_visa_jobs": 1,
-      "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
-    },
-    {
-      "employer_name": "Stonecreek Farms LTD.",
       "country_iso": "CA",
       "country_name": "Canada",
       "verification_basis": "Explicit Visa Stated + Register",
@@ -2650,7 +2650,7 @@
       "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
     },
     {
-      "employer_name": "Bench 1775 Winery",
+      "employer_name": "Brent Kelly Farms Inc",
       "country_iso": "CA",
       "country_name": "Canada",
       "verification_basis": "Explicit Visa Stated + Register",
@@ -2669,6 +2669,15 @@
     },
     {
       "employer_name": "Brookfield Gardens Inc",
+      "country_iso": "CA",
+      "country_name": "Canada",
+      "verification_basis": "Explicit Visa Stated + Register",
+      "live_open_jobs": 1,
+      "explicit_visa_jobs": 1,
+      "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
+    },
+    {
+      "employer_name": "Bryan Salazar",
       "country_iso": "CA",
       "country_name": "Canada",
       "verification_basis": "Explicit Visa Stated + Register",
@@ -2696,6 +2705,15 @@
     },
     {
       "employer_name": "Capilano Medical Centre",
+      "country_iso": "CA",
+      "country_name": "Canada",
+      "verification_basis": "Explicit Visa Stated + Register",
+      "live_open_jobs": 1,
+      "explicit_visa_jobs": 1,
+      "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
+    },
+    {
+      "employer_name": "Care Medical Imaging",
       "country_iso": "CA",
       "country_name": "Canada",
       "verification_basis": "Explicit Visa Stated + Register",
@@ -2758,15 +2776,6 @@
       "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
     },
     {
-      "employer_name": "Benetics AI",
-      "country_iso": "CH",
-      "country_name": "Switzerland",
-      "verification_basis": "Explicit Visa Stated + Register",
-      "live_open_jobs": 1,
-      "explicit_visa_jobs": 1,
-      "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
-    },
-    {
       "employer_name": "Poesis",
       "country_iso": "CH",
       "country_name": "Switzerland",
@@ -2777,6 +2786,24 @@
     },
     {
       "employer_name": "Cross Border Talents",
+      "country_iso": "DE",
+      "country_name": "Germany",
+      "verification_basis": "Explicit Visa Stated + Register",
+      "live_open_jobs": 1,
+      "explicit_visa_jobs": 1,
+      "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
+    },
+    {
+      "employer_name": "Eco Plus Solutions AB",
+      "country_iso": "DE",
+      "country_name": "Germany",
+      "verification_basis": "Explicit Visa Stated + Register",
+      "live_open_jobs": 1,
+      "explicit_visa_jobs": 1,
+      "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
+    },
+    {
+      "employer_name": "Jobs by Muxon",
       "country_iso": "DE",
       "country_name": "Germany",
       "verification_basis": "Explicit Visa Stated + Register",
@@ -2803,15 +2830,6 @@
       "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
     },
     {
-      "employer_name": "coera robotics",
-      "country_iso": "DE",
-      "country_name": "Germany",
-      "verification_basis": "Explicit Visa Stated + Register",
-      "live_open_jobs": 1,
-      "explicit_visa_jobs": 1,
-      "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
-    },
-    {
       "employer_name": "n8n",
       "country_iso": "DE",
       "country_name": "Germany",
@@ -2824,15 +2842,6 @@
       "employer_name": "samsara",
       "country_iso": "DE",
       "country_name": "Germany",
-      "verification_basis": "Explicit Visa Stated + Register",
-      "live_open_jobs": 1,
-      "explicit_visa_jobs": 1,
-      "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
-    },
-    {
-      "employer_name": "Accordion",
-      "country_iso": "GB",
-      "country_name": "United Kingdom",
       "verification_basis": "Explicit Visa Stated + Register",
       "live_open_jobs": 1,
       "explicit_visa_jobs": 1,
@@ -2903,15 +2912,6 @@
     },
     {
       "employer_name": "Cross Border Talents",
-      "country_iso": "GB",
-      "country_name": "United Kingdom",
-      "verification_basis": "Explicit Visa Stated + Register",
-      "live_open_jobs": 1,
-      "explicit_visa_jobs": 1,
-      "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
-    },
-    {
-      "employer_name": "Cygnethealth",
       "country_iso": "GB",
       "country_name": "United Kingdom",
       "verification_basis": "Explicit Visa Stated + Register",
@@ -3001,6 +3001,15 @@
       "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
     },
     {
+      "employer_name": "Riplo Limited",
+      "country_iso": "GB",
+      "country_name": "United Kingdom",
+      "verification_basis": "Explicit Visa Stated + Register",
+      "live_open_jobs": 1,
+      "explicit_visa_jobs": 1,
+      "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
+    },
+    {
       "employer_name": "SAMMY Labs",
       "country_iso": "GB",
       "country_name": "United Kingdom",
@@ -3046,7 +3055,7 @@
       "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
     },
     {
-      "employer_name": "The Sky Academy",
+      "employer_name": "True Talent Solutions Partners",
       "country_iso": "GB",
       "country_name": "United Kingdom",
       "verification_basis": "Explicit Visa Stated + Register",
@@ -3338,7 +3347,7 @@
       "country_iso": "GB",
       "country_name": "United Kingdom",
       "verification_basis": "Official Sponsor Register + Active Hiring",
-      "live_open_jobs": 4019,
+      "live_open_jobs": 4014,
       "explicit_visa_jobs": 0,
       "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
     },
@@ -3347,7 +3356,7 @@
       "country_iso": "DE",
       "country_name": "Germany",
       "verification_basis": "Verified Active Direct Hiring (Blue Card / EP Track)",
-      "live_open_jobs": 1366,
+      "live_open_jobs": 1368,
       "explicit_visa_jobs": 0,
       "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
     },
@@ -3365,7 +3374,7 @@
       "country_iso": "GB",
       "country_name": "United Kingdom",
       "verification_basis": "Official Sponsor Register + Active Hiring",
-      "live_open_jobs": 1240,
+      "live_open_jobs": 1230,
       "explicit_visa_jobs": 0,
       "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
     },
@@ -3374,7 +3383,7 @@
       "country_iso": "DE",
       "country_name": "Germany",
       "verification_basis": "Verified Active Direct Hiring (Blue Card / EP Track)",
-      "live_open_jobs": 1133,
+      "live_open_jobs": 1098,
       "explicit_visa_jobs": 0,
       "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
     },
@@ -3401,7 +3410,7 @@
       "country_iso": "SG",
       "country_name": "Singapore",
       "verification_basis": "Verified Active Direct Hiring (Blue Card / EP Track)",
-      "live_open_jobs": 931,
+      "live_open_jobs": 889,
       "explicit_visa_jobs": 0,
       "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
     },
@@ -3428,7 +3437,7 @@
       "country_iso": "DE",
       "country_name": "Germany",
       "verification_basis": "Verified Active Direct Hiring (Blue Card / EP Track)",
-      "live_open_jobs": 792,
+      "live_open_jobs": 791,
       "explicit_visa_jobs": 0,
       "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
     },
@@ -3464,7 +3473,7 @@
       "country_iso": "SG",
       "country_name": "Singapore",
       "verification_basis": "Verified Active Direct Hiring (Blue Card / EP Track)",
-      "live_open_jobs": 610,
+      "live_open_jobs": 607,
       "explicit_visa_jobs": 0,
       "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
     },
@@ -3473,7 +3482,7 @@
       "country_iso": "DE",
       "country_name": "Germany",
       "verification_basis": "Verified Active Direct Hiring (Blue Card / EP Track)",
-      "live_open_jobs": 594,
+      "live_open_jobs": 593,
       "explicit_visa_jobs": 0,
       "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
     },
@@ -3482,7 +3491,7 @@
       "country_iso": "GB",
       "country_name": "United Kingdom",
       "verification_basis": "Official Sponsor Register + Active Hiring",
-      "live_open_jobs": 592,
+      "live_open_jobs": 590,
       "explicit_visa_jobs": 0,
       "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
     },
@@ -3491,7 +3500,7 @@
       "country_iso": "DE",
       "country_name": "Germany",
       "verification_basis": "Verified Active Direct Hiring (Blue Card / EP Track)",
-      "live_open_jobs": 564,
+      "live_open_jobs": 566,
       "explicit_visa_jobs": 0,
       "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
     },
@@ -3500,16 +3509,7 @@
       "country_iso": "AU",
       "country_name": "Australia",
       "verification_basis": "Official Sponsor Register + Active Hiring",
-      "live_open_jobs": 552,
-      "explicit_visa_jobs": 0,
-      "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
-    },
-    {
-      "employer_name": "Bupa",
-      "country_iso": "GB",
-      "country_name": "United Kingdom",
-      "verification_basis": "Official Sponsor Register + Active Hiring",
-      "live_open_jobs": 549,
+      "live_open_jobs": 560,
       "explicit_visa_jobs": 0,
       "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
     },
@@ -3518,7 +3518,16 @@
       "country_iso": "SG",
       "country_name": "Singapore",
       "verification_basis": "Verified Active Direct Hiring (Blue Card / EP Track)",
-      "live_open_jobs": 548,
+      "live_open_jobs": 546,
+      "explicit_visa_jobs": 0,
+      "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
+    },
+    {
+      "employer_name": "Bupa",
+      "country_iso": "GB",
+      "country_name": "United Kingdom",
+      "verification_basis": "Official Sponsor Register + Active Hiring",
+      "live_open_jobs": 542,
       "explicit_visa_jobs": 0,
       "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
     },
@@ -3536,7 +3545,7 @@
       "country_iso": "DE",
       "country_name": "Germany",
       "verification_basis": "Verified Active Direct Hiring (Blue Card / EP Track)",
-      "live_open_jobs": 463,
+      "live_open_jobs": 469,
       "explicit_visa_jobs": 0,
       "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
     },
@@ -3559,15 +3568,6 @@
       "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
     },
     {
-      "employer_name": "Ag",
-      "country_iso": "DE",
-      "country_name": "Germany",
-      "verification_basis": "Verified Active Direct Hiring (Blue Card / EP Track)",
-      "live_open_jobs": 437,
-      "explicit_visa_jobs": 0,
-      "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
-    },
-    {
       "employer_name": "SIXT",
       "country_iso": "DE",
       "country_name": "Germany",
@@ -3582,6 +3582,15 @@
       "country_name": "Germany",
       "verification_basis": "Verified Active Direct Hiring (Blue Card / EP Track)",
       "live_open_jobs": 433,
+      "explicit_visa_jobs": 0,
+      "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
+    },
+    {
+      "employer_name": "Ag",
+      "country_iso": "DE",
+      "country_name": "Germany",
+      "verification_basis": "Verified Active Direct Hiring (Blue Card / EP Track)",
+      "live_open_jobs": 432,
       "explicit_visa_jobs": 0,
       "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
     },
@@ -3604,11 +3613,20 @@
       "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
     },
     {
+      "employer_name": "Securitas",
+      "country_iso": "DE",
+      "country_name": "Germany",
+      "verification_basis": "Verified Active Direct Hiring (Blue Card / EP Track)",
+      "live_open_jobs": 382,
+      "explicit_visa_jobs": 0,
+      "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
+    },
+    {
       "employer_name": "United Overseas Bank",
       "country_iso": "SG",
       "country_name": "Singapore",
       "verification_basis": "Verified Active Direct Hiring (Blue Card / EP Track)",
-      "live_open_jobs": 383,
+      "live_open_jobs": 382,
       "explicit_visa_jobs": 0,
       "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
     },
@@ -3644,25 +3662,7 @@
       "country_iso": "GB",
       "country_name": "United Kingdom",
       "verification_basis": "Official Sponsor Register + Active Hiring",
-      "live_open_jobs": 364,
-      "explicit_visa_jobs": 0,
-      "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
-    },
-    {
-      "employer_name": "METRO/MAKRO",
-      "country_iso": "DE",
-      "country_name": "Germany",
-      "verification_basis": "Verified Active Direct Hiring (Blue Card / EP Track)",
-      "live_open_jobs": 362,
-      "explicit_visa_jobs": 0,
-      "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
-    },
-    {
-      "employer_name": "Securitas",
-      "country_iso": "DE",
-      "country_name": "Germany",
-      "verification_basis": "Verified Active Direct Hiring (Blue Card / EP Track)",
-      "live_open_jobs": 362,
+      "live_open_jobs": 355,
       "explicit_visa_jobs": 0,
       "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
     },
@@ -3698,16 +3698,7 @@
       "country_iso": "GB",
       "country_name": "United Kingdom",
       "verification_basis": "Official Sponsor Register + Active Hiring",
-      "live_open_jobs": 272,
-      "explicit_visa_jobs": 0,
-      "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
-    },
-    {
-      "employer_name": "Frasers Group",
-      "country_iso": "GB",
-      "country_name": "United Kingdom",
-      "verification_basis": "Official Sponsor Register + Active Hiring",
-      "live_open_jobs": 252,
+      "live_open_jobs": 271,
       "explicit_visa_jobs": 0,
       "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
     },
@@ -3725,7 +3716,7 @@
       "country_iso": "CH",
       "country_name": "Switzerland",
       "verification_basis": "Verified Active Direct Hiring (Blue Card / EP Track)",
-      "live_open_jobs": 205,
+      "live_open_jobs": 204,
       "explicit_visa_jobs": 0,
       "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
     },
@@ -3734,7 +3725,7 @@
       "country_iso": "AU",
       "country_name": "Australia",
       "verification_basis": "Official Sponsor Register + Active Hiring",
-      "live_open_jobs": 194,
+      "live_open_jobs": 189,
       "explicit_visa_jobs": 0,
       "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
     },
@@ -3743,7 +3734,7 @@
       "country_iso": "AU",
       "country_name": "Australia",
       "verification_basis": "Official Sponsor Register + Active Hiring",
-      "live_open_jobs": 187,
+      "live_open_jobs": 181,
       "explicit_visa_jobs": 0,
       "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
     },
@@ -3775,20 +3766,20 @@
       "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
     },
     {
-      "employer_name": "Alliander",
-      "country_iso": "NL",
-      "country_name": "Netherlands",
-      "verification_basis": "Official Sponsor Register + Active Hiring",
-      "live_open_jobs": 136,
-      "explicit_visa_jobs": 0,
-      "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
-    },
-    {
       "employer_name": "CKW",
       "country_iso": "CH",
       "country_name": "Switzerland",
       "verification_basis": "Verified Active Direct Hiring (Blue Card / EP Track)",
       "live_open_jobs": 135,
+      "explicit_visa_jobs": 0,
+      "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
+    },
+    {
+      "employer_name": "Alliander",
+      "country_iso": "NL",
+      "country_name": "Netherlands",
+      "verification_basis": "Official Sponsor Register + Active Hiring",
+      "live_open_jobs": 132,
       "explicit_visa_jobs": 0,
       "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
     },
@@ -3806,7 +3797,7 @@
       "country_iso": "CH",
       "country_name": "Switzerland",
       "verification_basis": "Verified Active Direct Hiring (Blue Card / EP Track)",
-      "live_open_jobs": 127,
+      "live_open_jobs": 126,
       "explicit_visa_jobs": 0,
       "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
     },
@@ -3824,7 +3815,7 @@
       "country_iso": "IE",
       "country_name": "Ireland",
       "verification_basis": "Official Sponsor Register + Active Hiring",
-      "live_open_jobs": 117,
+      "live_open_jobs": 115,
       "explicit_visa_jobs": 0,
       "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
     },
@@ -3833,7 +3824,7 @@
       "country_iso": "NZ",
       "country_name": "New Zealand",
       "verification_basis": "Official Sponsor Register + Active Hiring",
-      "live_open_jobs": 111,
+      "live_open_jobs": 110,
       "explicit_visa_jobs": 0,
       "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
     },
@@ -3842,7 +3833,7 @@
       "country_iso": "CH",
       "country_name": "Switzerland",
       "verification_basis": "Verified Active Direct Hiring (Blue Card / EP Track)",
-      "live_open_jobs": 109,
+      "live_open_jobs": 108,
       "explicit_visa_jobs": 0,
       "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
     },
@@ -3856,20 +3847,20 @@
       "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
     },
     {
-      "employer_name": "Fulton Hogan",
-      "country_iso": "NZ",
-      "country_name": "New Zealand",
+      "employer_name": "Accenture",
+      "country_iso": "NL",
+      "country_name": "Netherlands",
       "verification_basis": "Official Sponsor Register + Active Hiring",
       "live_open_jobs": 100,
       "explicit_visa_jobs": 0,
       "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
     },
     {
-      "employer_name": "Accenture",
-      "country_iso": "NL",
-      "country_name": "Netherlands",
+      "employer_name": "Fulton Hogan",
+      "country_iso": "NZ",
+      "country_name": "New Zealand",
       "verification_basis": "Official Sponsor Register + Active Hiring",
-      "live_open_jobs": 97,
+      "live_open_jobs": 93,
       "explicit_visa_jobs": 0,
       "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
     },
@@ -3928,11 +3919,11 @@
       "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
     },
     {
-      "employer_name": "Axpo Systems AG",
-      "country_iso": "CH",
-      "country_name": "Switzerland",
-      "verification_basis": "Verified Active Direct Hiring (Blue Card / EP Track)",
-      "live_open_jobs": 71,
+      "employer_name": "Accenture",
+      "country_iso": "IE",
+      "country_name": "Ireland",
+      "verification_basis": "Official Sponsor Register + Active Hiring",
+      "live_open_jobs": 70,
       "explicit_visa_jobs": 0,
       "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
     },
@@ -3940,15 +3931,6 @@
       "employer_name": "Datasnipper",
       "country_iso": "NL",
       "country_name": "Netherlands",
-      "verification_basis": "Official Sponsor Register + Active Hiring",
-      "live_open_jobs": 71,
-      "explicit_visa_jobs": 0,
-      "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
-    },
-    {
-      "employer_name": "Accenture",
-      "country_iso": "IE",
-      "country_name": "Ireland",
       "verification_basis": "Official Sponsor Register + Active Hiring",
       "live_open_jobs": 70,
       "explicit_visa_jobs": 0,
@@ -3960,6 +3942,15 @@
       "country_name": "Netherlands",
       "verification_basis": "Official Sponsor Register + Active Hiring",
       "live_open_jobs": 69,
+      "explicit_visa_jobs": 0,
+      "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
+    },
+    {
+      "employer_name": "Axpo Group",
+      "country_iso": "CH",
+      "country_name": "Switzerland",
+      "verification_basis": "Verified Active Direct Hiring (Blue Card / EP Track)",
+      "live_open_jobs": 68,
       "explicit_visa_jobs": 0,
       "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
     },
@@ -4018,6 +4009,15 @@
       "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
     },
     {
+      "employer_name": "Julius Baer",
+      "country_iso": "CH",
+      "country_name": "Switzerland",
+      "verification_basis": "Verified Active Direct Hiring (Blue Card / EP Track)",
+      "live_open_jobs": 62,
+      "explicit_visa_jobs": 0,
+      "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
+    },
+    {
       "employer_name": "Bluestone Personnel  Limited",
       "country_iso": "IE",
       "country_name": "Ireland",
@@ -4072,15 +4072,6 @@
       "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
     },
     {
-      "employer_name": "Stedin Groep Personeels B.V.",
-      "country_iso": "NL",
-      "country_name": "Netherlands",
-      "verification_basis": "Official Sponsor Register + Active Hiring",
-      "live_open_jobs": 53,
-      "explicit_visa_jobs": 0,
-      "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
-    },
-    {
       "employer_name": "ClickHouse",
       "country_iso": "NL",
       "country_name": "Netherlands",
@@ -4088,6 +4079,15 @@
       "live_open_jobs": 52,
       "explicit_visa_jobs": 0,
       "visapath_lookup_url": "https://visaspaths.com/guides/sponsor-nl-clickhouse/"
+    },
+    {
+      "employer_name": "Stedin Groep Personeels B.V.",
+      "country_iso": "NL",
+      "country_name": "Netherlands",
+      "verification_basis": "Official Sponsor Register + Active Hiring",
+      "live_open_jobs": 52,
+      "explicit_visa_jobs": 0,
+      "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
     },
     {
       "employer_name": "KPN",
@@ -4153,6 +4153,15 @@
       "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
     },
     {
+      "employer_name": "Booking.com",
+      "country_iso": "NL",
+      "country_name": "Netherlands",
+      "verification_basis": "Official Sponsor Register + Active Hiring",
+      "live_open_jobs": 36,
+      "explicit_visa_jobs": 0,
+      "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
+    },
+    {
       "employer_name": "Nearfield Instruments",
       "country_iso": "NL",
       "country_name": "Netherlands",
@@ -4169,15 +4178,6 @@
       "live_open_jobs": 35,
       "explicit_visa_jobs": 0,
       "visapath_lookup_url": "https://visaspaths.com/guides/sponsor-ie-notion/"
-    },
-    {
-      "employer_name": "Booking.com",
-      "country_iso": "NL",
-      "country_name": "Netherlands",
-      "verification_basis": "Official Sponsor Register + Active Hiring",
-      "live_open_jobs": 35,
-      "explicit_visa_jobs": 0,
-      "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
     },
     {
       "employer_name": "WPP Media",
@@ -4243,15 +4243,6 @@
       "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
     },
     {
-      "employer_name": "Auckland Council",
-      "country_iso": "NZ",
-      "country_name": "New Zealand",
-      "verification_basis": "Official Sponsor Register + Active Hiring",
-      "live_open_jobs": 32,
-      "explicit_visa_jobs": 0,
-      "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
-    },
-    {
       "employer_name": "Kuehne+Nagel",
       "country_iso": "NL",
       "country_name": "Netherlands",
@@ -4279,6 +4270,15 @@
       "visapath_lookup_url": "https://visaspaths.com/guides/sponsor-nl-dnata-b-v/"
     },
     {
+      "employer_name": "Auckland Council",
+      "country_iso": "NZ",
+      "country_name": "New Zealand",
+      "verification_basis": "Official Sponsor Register + Active Hiring",
+      "live_open_jobs": 31,
+      "explicit_visa_jobs": 0,
+      "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
+    },
+    {
       "employer_name": "Toast",
       "country_iso": "IE",
       "country_name": "Ireland",
@@ -4286,6 +4286,15 @@
       "live_open_jobs": 30,
       "explicit_visa_jobs": 0,
       "visapath_lookup_url": "https://visaspaths.com/guides/sponsor-ie-toast/"
+    },
+    {
+      "employer_name": "A&L Goodbody LLP",
+      "country_iso": "IE",
+      "country_name": "Ireland",
+      "verification_basis": "Official Sponsor Register + Active Hiring",
+      "live_open_jobs": 29,
+      "explicit_visa_jobs": 0,
+      "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
     },
     {
       "employer_name": "Agrifirm Group B.V.",
@@ -4324,6 +4333,24 @@
       "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
     },
     {
+      "employer_name": "Air New Zealand",
+      "country_iso": "NZ",
+      "country_name": "New Zealand",
+      "verification_basis": "Official Sponsor Register + Active Hiring",
+      "live_open_jobs": 29,
+      "explicit_visa_jobs": 0,
+      "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
+    },
+    {
+      "employer_name": "University of Auckland",
+      "country_iso": "NZ",
+      "country_name": "New Zealand",
+      "verification_basis": "Official Sponsor Register + Active Hiring",
+      "live_open_jobs": 29,
+      "explicit_visa_jobs": 0,
+      "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
+    },
+    {
       "employer_name": "PFH Technology Group",
       "country_iso": "IE",
       "country_name": "Ireland",
@@ -4336,24 +4363,6 @@
       "employer_name": "Protex AI",
       "country_iso": "IE",
       "country_name": "Ireland",
-      "verification_basis": "Official Sponsor Register + Active Hiring",
-      "live_open_jobs": 28,
-      "explicit_visa_jobs": 0,
-      "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
-    },
-    {
-      "employer_name": "Air New Zealand",
-      "country_iso": "NZ",
-      "country_name": "New Zealand",
-      "verification_basis": "Official Sponsor Register + Active Hiring",
-      "live_open_jobs": 28,
-      "explicit_visa_jobs": 0,
-      "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
-    },
-    {
-      "employer_name": "University of Auckland",
-      "country_iso": "NZ",
-      "country_name": "New Zealand",
       "verification_basis": "Official Sponsor Register + Active Hiring",
       "live_open_jobs": 28,
       "explicit_visa_jobs": 0,
@@ -4418,7 +4427,7 @@
       "country_iso": "IE",
       "country_name": "Ireland",
       "verification_basis": "Official Sponsor Register + Active Hiring",
-      "live_open_jobs": 25,
+      "live_open_jobs": 24,
       "explicit_visa_jobs": 0,
       "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
     },
@@ -4441,25 +4450,7 @@
       "visapath_lookup_url": "https://visaspaths.com/guides/sponsor-ie-snowflake/"
     },
     {
-      "employer_name": "Fastned",
-      "country_iso": "NL",
-      "country_name": "Netherlands",
-      "verification_basis": "Official Register + Verified Live Hiring",
-      "live_open_jobs": 23,
-      "explicit_visa_jobs": 0,
-      "visapath_lookup_url": "https://visaspaths.com/guides/sponsor-nl-fastned/"
-    },
-    {
       "employer_name": "Lefebvre Sdu",
-      "country_iso": "NL",
-      "country_name": "Netherlands",
-      "verification_basis": "Official Sponsor Register + Active Hiring",
-      "live_open_jobs": 23,
-      "explicit_visa_jobs": 0,
-      "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
-    },
-    {
-      "employer_name": "Microsoft",
       "country_iso": "NL",
       "country_name": "Netherlands",
       "verification_basis": "Official Sponsor Register + Active Hiring",
@@ -4477,9 +4468,18 @@
       "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
     },
     {
-      "employer_name": "Emeis Ireland",
-      "country_iso": "IE",
-      "country_name": "Ireland",
+      "employer_name": "Fastned",
+      "country_iso": "NL",
+      "country_name": "Netherlands",
+      "verification_basis": "Official Register + Verified Live Hiring",
+      "live_open_jobs": 22,
+      "explicit_visa_jobs": 0,
+      "visapath_lookup_url": "https://visaspaths.com/guides/sponsor-nl-fastned/"
+    },
+    {
+      "employer_name": "Microsoft",
+      "country_iso": "NL",
+      "country_name": "Netherlands",
       "verification_basis": "Official Sponsor Register + Active Hiring",
       "live_open_jobs": 22,
       "explicit_visa_jobs": 0,
@@ -4499,7 +4499,7 @@
       "country_iso": "NZ",
       "country_name": "New Zealand",
       "verification_basis": "Official Sponsor Register + Active Hiring",
-      "live_open_jobs": 17,
+      "live_open_jobs": 18,
       "explicit_visa_jobs": 0,
       "visapath_lookup_url": "https://visaspaths.com/visa-jobs/"
     }
