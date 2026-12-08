@@ -1,6 +1,8 @@
 {
   "dataset": "2026 Global Visa Sponsorship Hiring & Hidden-Rejection Index",
   "publisher": "VisaPath (https://visaspaths.com)",
+  "doi": "10.5281/zenodo.24963676",
+  "zenodo_url": "https://zenodo.org/records/24963676",
   "license": "CC-BY-4.0",
   "snapshot_version": "20261207T032751604921Z",
   "updated_at": "2026-12-08",

@@ -1,7 +1,10 @@
 # Global Visa Sponsorship Hiring & Hidden-Rejection Index (2026 Open Dataset)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24963676.svg)](https://doi.org/10.5281/zenodo.24963676)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Updated](https://img.shields.io/badge/Snapshot-2026-12-08-0b6b4d.svg)](https://visaspaths.com/guides/2026-global-visa-sponsorship-ghost-job-data-report/)
+
+> **Official Zenodo Archival DOI (CC-BY-4.0):** [`10.5281/zenodo.24963676`](https://doi.org/10.5281/zenodo.24963676) (Concept DOI: [`10.5281/zenodo.24963675`](https://doi.org/10.5281/zenodo.24963675)) — `VisaPath Research Team, & Li, W. (2026). 2026 Global Work-Visa Sponsorship & Direct-ATS Hiring Benchmark (Aggregate Statistical Tables) (Version 1.0.0) [Dataset]. Zenodo.`
 
 Open empirical labor-market benchmark by **[VisaPath](https://visaspaths.com/en/)** auditing **8,797,295 live employer job postings** across **100 hiring sources**, cross-matched against **419,918 officially registered visa sponsor entities** (UK Home Office, US DOL/USCIS H-1B, Netherlands IND, Canada LMIA, Australia 482, Ireland, and New Zealand AEWV).
 
