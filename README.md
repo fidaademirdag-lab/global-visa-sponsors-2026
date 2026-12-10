@@ -2,7 +2,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24963676.svg)](https://doi.org/10.5281/zenodo.24963676)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
-[![Updated](https://img.shields.io/badge/Snapshot-2026-12-08-0b6b4d.svg)](https://visaspaths.com/guides/2026-global-visa-sponsorship-ghost-job-data-report/)
+[![Updated](https://img.shields.io/badge/Snapshot-2026-12-10-0b6b4d.svg)](https://visaspaths.com/guides/2026-global-visa-sponsorship-ghost-job-data-report/)
 
 > **Official Zenodo Archival DOI (CC-BY-4.0):** [`10.5281/zenodo.24963676`](https://doi.org/10.5281/zenodo.24963676) (Concept DOI: [`10.5281/zenodo.24963675`](https://doi.org/10.5281/zenodo.24963675)) — `VisaPath Research Team, & Li, W. (2026). 2026 Global Work-Visa Sponsorship & Direct-ATS Hiring Benchmark (Aggregate Statistical Tables) (Version 1.0.0) [Dataset]. Zenodo.`
 
@@ -51,17 +51,17 @@ Open empirical labor-market benchmark by **[VisaPath](https://visaspaths.com/en/
 | **United States (US)** | 28,223 | 6,501 (939 sponsors) | USD 136,435 – 281,000/yr (n=6,244 native-currency postings) | communication, python, java, aws |
 | **United Kingdom (GB)** | 2,390 | 344 (149 sponsors) | GBP 70,000 – 150,000/yr (n=117 native-currency postings) | communication, python, aws, java |
 | **Germany (DE)** | 5,531 | 2 (2 sponsors) | EUR 50,000 – 81,904/yr (n=458 native-currency postings) | java, python, docker, javascript |
-| **Netherlands (NL)** | 1,680 | 71 (45 sponsors) | Insufficient native-currency disclosed samples (verify against statutory visa floor) | plc, python, java, azure |
+| **Netherlands (NL)** | 1,680 | 71 (45 sponsors) | Verify against statutory visa salary floor | plc, python, java, azure |
 | **Canada (CA)** | 2,782 | 61 (24 sponsors) | CAD 100,000 – 195,000/yr (n=145 native-currency postings) | communication, java, python, aws |
-| **Australia (AU)** | 526 | 45 (16 sponsors) | Insufficient native-currency disclosed samples (verify against statutory visa floor) | communication, python, aws, javascript |
+| **Australia (AU)** | 526 | 45 (16 sponsors) | Verify against statutory visa salary floor | communication, python, aws, javascript |
 | **Ireland (IE)** | 507 | 73 (12 sponsors) | EUR 80,000 – 144,000/yr (n=17 native-currency postings) | communication, java, aws, python |
 | **Singapore (SG)** | 1,719 | 5 (2 sponsors) | SGD 4,500 – 12,000/mo (n=741 native-currency postings) | communication, java, python, aws |
-| **New Zealand (NZ)** | 82 | 25 (10 sponsors) | Insufficient native-currency disclosed samples (verify against statutory visa floor) | communication, aws, azure, react |
-| **Switzerland (CH)** | 584 | 0 (0 sponsors) | Insufficient native-currency disclosed samples (verify against statutory visa floor) | java, python, communication, kubernetes |
+| **New Zealand (NZ)** | 82 | 25 (10 sponsors) | Verify against statutory visa salary floor | communication, aws, azure, react |
+| **Switzerland (CH)** | 584 | 0 (0 sponsors) | Verify against statutory visa salary floor | java, python, communication, kubernetes |
 
 ---
 
-## Daily Sample: 40 Live Visa-Sponsoring Openings (2026-12-08)
+## Daily Sample: 40 Live Visa-Sponsoring Openings (2026-12-10)
 
 > Automatically refreshed daily. Search all **8,797,295 live direct-ATS openings & 10-country registered visa sponsors (zero login)** at **[visaspaths.com/visa-jobs/](https://visaspaths.com/visa-jobs/)** or check sponsor licences at **[live-visa-sponsor-employer-checker-2026](https://visaspaths.com/guides/live-visa-sponsor-employer-checker-2026/)**.
 
@@ -82,7 +82,7 @@ Open empirical labor-market benchmark by **[VisaPath](https://visaspaths.com/en/
 | **VDL Weweler** | Lasser & Samensteller luchtveersystemen | Apeldoorn, Gelderland (NL) | Registered Sponsor | 2026-12-05 | [View Live](https://visaspaths.com/visa-jobs/) |
 | **Ultimate Performance** | Personal Trainer - Amsterdam | Amsterdam, North Holland, NL (NL) | Explicit Visa | 2026-10-28 | [View Live](https://visaspaths.com/visa-jobs/) |
 | **Blue Heart Energy B.V.** | Production Technician | Heemskerk, Noord-Holland, Netherlands (NL) | Registered Sponsor | 2026-12-02 | [View Live](https://visaspaths.com/visa-jobs/) |
-| **Velenosi&Meredith** | Live Studio Presenter Roles / Multilingual Opportunities Across Europe & UAE | Amsterdam, North Holland, Netherlands (NL) | Explicit Visa | 2026-12-08 | [View Live](https://visaspaths.com/visa-jobs/) |
+| **Velenosi&Meredith** | Live Studio Presenter Roles / Multilingual Opportunities Across Europe & UAE | Amsterdam, North Holland, Netherlands (NL) | Explicit Visa | 2026-12-10 | [View Live](https://visaspaths.com/visa-jobs/) |
 | **SAP IT Business Systeme** | Working Student (f/m/d) - Billable Services Category Team  | Walldorf, de (DE) | Verified Active | 2026-11-26 | [View Live](https://visaspaths.com/visa-jobs/) |
 | **HelloFresh** | [DACH MAG] Senior Automatisierungstechniker Schicht (all genders) | Magdeburg, Saxony-Anhalt, Germany (DE) | Verified Active | 2026-11-19 | [View Live](https://visaspaths.com/visa-jobs/) |
 | **Drees & Sommer SE** | Projektleiter (w/m/d) Bahn- und Mobilitätsinfrastruktur | Stuttgart, BW, de (DE) | Verified Active | 2026-11-25 | [View Live](https://visaspaths.com/visa-jobs/) |
