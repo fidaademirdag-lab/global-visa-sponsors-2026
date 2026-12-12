@@ -1,344 +1,346 @@
 country_iso,country_name,role_track,active_jobs,active_employers,registered_sponsor_jobs,registered_sponsor_employers,salary_currency,salary_period,salary_samples,salary_p25,salary_p75,top_ats_keywords
-AU,Australia,all-roles,52099,3774,4668,193,AUD,YEAR,70,83000.0,204562.5,communication; customer service; excel; teamwork
-AU,Australia,accountant,250,154,16,13,,,0,,,cpa; communication; excel; audit
-AU,Australia,accounting-finance,486,260,44,25,,,0,,,cpa; communication; excel; audit
-AU,Australia,ai-engineering,65,45,3,3,,,0,,,azure; python; llm; aws
-AU,Australia,baker-pastry,790,82,39,6,,,0,,,food safety; communication; food preparation; teamwork
-AU,Australia,business-analyst,310,108,30,10,,,0,,,communication; data analysis; azure; sql
-AU,Australia,care-worker,202,27,67,3,,,0,,,first aid; communication; reconciliation; customer service
-AU,Australia,chef-hospitality,610,78,39,6,,,0,,,food safety; communication; food preparation; teamwork
-AU,Australia,construction-trades,1359,391,126,34,,,0,,,communication; azure; troubleshooting; aws
-AU,Australia,cybersecurity-qa,210,86,20,11,,,0,,,communication; aws; azure; python
-AU,Australia,data-ai,787,245,63,22,,,0,,,communication; sql; python; azure
-AU,Australia,data-engineering,166,56,18,7,,,0,,,sql; python; azure; data modelling
-AU,Australia,delivery-logistics,110,51,12,6,,,0,,,customer service; communication; forklift; first aid
-AU,Australia,design-ux,121,57,8,6,,,0,,,communication; figma; javascript; teamwork
-AU,Australia,devops,157,59,8,5,,,0,,,azure; communication; aws; docker
-AU,Australia,devops-cloud,526,179,48,15,,,0,,,communication; azure; troubleshooting; aws
-AU,Australia,finance-accounting,566,288,45,26,,,0,,,communication; cpa; excel; audit
-AU,Australia,fullstack-engineering,47,30,5,3,,,0,,,react; aws; javascript; communication
-AU,Australia,healthcare,1943,140,328,14,,,0,,,communication; patient care; teamwork; reconciliation
-AU,Australia,hospitality,1293,117,47,10,,,0,,,food safety; communication; customer service; food preparation
-AU,Australia,hr-recruiting,37,33,1,1,,,0,,,communication; payroll; project management; customer service
-AU,Australia,marketing,359,243,19,13,,,0,,,communication; crm; project management; seo
-AU,Australia,mechanic-technician,45,30,4,4,,,0,,,communication; troubleshooting; plc; plumbing
-AU,Australia,mechanical-electrical,281,104,13,7,,,0,,,communication; procurement; reconciliation; project management
-AU,Australia,nurse-healthcare,976,95,105,10,,,0,,,communication; patient care; teamwork; reconciliation
-AU,Australia,physiotherapist,189,39,28,7,,,0,,,communication; patient care; reconciliation; teamwork
-AU,Australia,product-management,234,127,10,8,,,0,,,communication; llm; reconciliation; project management
-AU,Australia,project-management,609,249,63,20,,,0,,,project management; communication; procurement; pmp
-AU,Australia,sales-management,260,171,22,12,,,0,,,communication; crm; customer service; salesforce
-AU,Australia,software-dev,574,211,47,17,,,0,,,communication; python; aws; javascript
-AU,Australia,software-engineering,505,193,43,15,,,0,,,communication; python; aws; javascript
-AU,Australia,supply-chain-logistics,272,134,27,11,,,0,,,forklift; communication; customer service; supply chain
-AU,Australia,teacher-education,521,54,2,2,,,0,,,communication; first aid; reconciliation; classroom management
-AU,Australia,tech-internet,1420,417,129,34,,,0,,,communication; aws; azure; python
-CA,Canada,all-roles,223404,45042,8366,1317,CAD,HOUR,2240,19.0,36.0,communication; customer service; excel; teamwork
-CA,Canada,accountant,1204,687,26,16,CAD,YEAR,23,65000.0,103000.0,excel; cpa; communication; audit
-CA,Canada,accounting-finance,2455,1466,71,38,CAD,YEAR,33,65000.0,105000.0,excel; communication; cpa; payroll
-CA,Canada,ai-engineering,243,130,9,3,CAD,YEAR,20,100000.0,175000.0,azure; python; llm; aws
-CA,Canada,baker-pastry,7145,3952,339,85,CAD,HOURLY,95,18.0,24.25,communication; food safety; food preparation; sanitation
-CA,Canada,business-analyst,714,309,16,9,,,0,,,communication; project management; excel; data analysis
-CA,Canada,care-worker,1894,1303,111,14,CAD,HOUR,79,20.0,25.0,communication; first aid; patient care; customer service
-CA,Canada,chef-hospitality,6242,3628,264,77,CAD,HOURLY,79,18.0,25.0,communication; food safety; food preparation; sanitation
-CA,Canada,construction-trades,6995,4115,242,149,CAD,HOUR,95,22.5,45.0,communication; welding; troubleshooting; plumbing
-CA,Canada,cybersecurity-qa,311,196,13,8,CAD,YEAR,9,100000.0,200000.0,communication; aws; python; azure
-CA,Canada,data-ai,1933,803,60,21,CAD,YEAR,73,100000.0,190000.0,communication; python; sql; azure
-CA,Canada,data-engineering,330,192,14,5,CAD,YEAR,8,97625.0,176825.0,python; sql; azure; communication
-CA,Canada,delivery-logistics,2717,1791,85,78,CAD,HOURLY,36,31.225,37.6,customer service; communication; preventive maintenance; clean driving record
-CA,Canada,design-ux,432,255,26,11,CAD,YEAR,10,70000.0,123750.0,communication; figma; cad; autocad
-CA,Canada,devops,314,186,7,5,CAD,YEAR,8,94477.5,170000.0,azure; docker; communication; kubernetes
-CA,Canada,devops-cloud,765,393,22,12,CAD,YEAR,18,89932.5,186250.0,communication; azure; troubleshooting; python
-CA,Canada,finance-accounting,2593,1514,77,42,CAD,YEAR,33,65000.0,105000.0,excel; communication; cpa; payroll
-CA,Canada,fullstack-engineering,305,175,10,3,CAD,YEAR,32,88000.0,190000.0,communication; javascript; react; docker
-CA,Canada,healthcare,11268,2276,456,35,CAD,HOUR,371,23.27,54.14,communication; patient care; cad; first aid
-CA,Canada,hospitality,10904,5066,456,95,CAD,HOURLY,130,18.0,29.512500000000003,communication; customer service; food safety; food preparation
-CA,Canada,hr-recruiting,295,202,10,4,CAD,YEAR,7,72500.0,135000.0,communication; excel; payroll; cad
-CA,Canada,marketing,1307,883,29,19,CAD,YEAR,38,71250.0,138750.0,communication; seo; project management; crm
-CA,Canada,mechanic-technician,811,355,29,13,,,0,,,communication; troubleshooting; plumbing; preventive maintenance
-CA,Canada,mechanical-electrical,1025,366,18,11,CAD,YEAR,21,90000.0,145000.0,communication; autocad; project management; procurement
-CA,Canada,nurse-healthcare,6182,432,120,12,CAD,HOUR,190,28.134999999999998,59.52,communication; patient care; cad; bls
-CA,Canada,pharmacist,606,107,24,5,CAD,HOUR,34,51.0,60.0,patient care; communication; customer service; cad
-CA,Canada,physiotherapist,685,241,35,6,CAD,HOUR,39,36.92,54.57,communication; patient care; teamwork; bls
-CA,Canada,product-management,908,475,27,17,CAD,YEAR,54,116500.0,219750.0,communication; cad; sql; crm
-CA,Canada,project-management,2206,963,65,23,CAD,YEAR,55,69399.0,140000.0,project management; communication; pmp; procurement
-CA,Canada,sales-management,595,388,5,3,CAD,YEAR,5,65000.0,140000.0,communication; crm; customer service; excel
-CA,Canada,software-dev,3071,1006,67,25,CAD,YEAR,150,100000.0,195000.0,communication; java; python; aws
-CA,Canada,software-engineering,2728,901,62,25,CAD,YEAR,134,100000.0,196500.0,communication; java; python; aws
-CA,Canada,supply-chain-logistics,4550,2640,120,104,CAD,HOUR,44,18.85,25.7075,communication; customer service; preventive maintenance; forklift
-CA,Canada,teacher-education,694,201,12,5,CAD,HOUR,6,21.0,29.75,communication; cad; first aid; teamwork
-CA,Canada,tech-internet,4474,1434,107,38,CAD,YEAR,185,100000.0,200000.0,communication; python; aws; java
-CA,Canada,truck-driver,625,597,33,32,CAD,HOURLY,12,31.5,37.7,preventive maintenance; communication; customer service; clean driving record
-CH,Switzerland,all-roles,85534,10699,92,4,,,0,,,communication; sap; ms office; excel
-CH,Switzerland,accountant,361,183,0,0,,,0,,,excel; gaap; sap; ms office
-CH,Switzerland,accounting-finance,483,249,0,0,,,0,,,excel; gaap; sap; communication
-CH,Switzerland,ai-engineering,71,48,0,0,,,0,,,python; azure; llm; docker
-CH,Switzerland,baker-pastry,1306,502,0,0,,,0,,,haccp; communication; führerschein; food safety
-CH,Switzerland,business-analyst,210,126,0,0,,,0,,,communication; sql; sap; java
-CH,Switzerland,care-worker,237,91,0,0,,,0,,,führerschein; communication; payroll; tiktok
-CH,Switzerland,chef-hospitality,1137,456,0,0,,,0,,,haccp; communication; führerschein; food safety
-CH,Switzerland,construction-trades,2900,690,5,1,CHF,MONTH,11,5350.0,7400.0,führerschein; communication; azure; cnc
-CH,Switzerland,cybersecurity-qa,182,96,2,1,,,0,,,azure; communication; python; aws
-CH,Switzerland,data-ai,500,262,0,0,,,0,,,python; sql; communication; azure
-CH,Switzerland,data-engineering,76,59,0,0,,,0,,,python; sql; azure; snowflake
-CH,Switzerland,delivery-logistics,30,18,0,0,,,0,,,communication; führerschein
-CH,Switzerland,design-ux,55,31,0,0,,,0,,,figma; communication; cad; ms office
-CH,Switzerland,devops,142,83,0,0,,,0,,,kubernetes; azure; docker; python
-CH,Switzerland,devops-cloud,728,342,0,0,,,0,,,azure; kubernetes; troubleshooting; communication
-CH,Switzerland,finance-accounting,516,268,0,0,,,0,,,excel; communication; gaap; audit
-CH,Switzerland,fullstack-engineering,49,30,0,0,,,0,,,java; react; docker; kubernetes
-CH,Switzerland,healthcare,2143,411,0,0,,,0,,,communication; teamwork; führerschein; ms office
-CH,Switzerland,hospitality,1516,564,0,0,,,0,,,haccp; communication; führerschein; food safety
-CH,Switzerland,hr-recruiting,85,71,0,0,,,0,,,payroll; excel; communication; ms office
-CH,Switzerland,marketing,256,155,0,0,,,0,,,communication; seo; crm; project management
-CH,Switzerland,mechanic-technician,817,353,0,0,,,0,,,cnc; sap; ms office; communication
-CH,Switzerland,mechanical-electrical,272,132,0,0,,,0,,,communication; cad; troubleshooting; solidworks
-CH,Switzerland,nurse-healthcare,1670,302,0,0,,,0,,,communication; teamwork; ms office; iso 9001
-CH,Switzerland,pharmacist,67,31,0,0,,,0,,,iso 9001; gmp; sap; communication
-CH,Switzerland,physiotherapist,152,80,0,0,,,0,,,patient care; teamwork
-CH,Switzerland,product-management,337,194,0,0,,,0,,,communication; excel; supply chain; sap
-CH,Switzerland,project-management,2342,880,1,1,CHF,YEAR,10,99125.0,140000.0,cad; communication; ms office; project management
-CH,Switzerland,sales-management,278,190,0,0,,,0,,,crm; communication; ms office; salesforce
-CH,Switzerland,software-dev,674,304,0,0,,,0,,,java; python; communication; docker
-CH,Switzerland,software-engineering,589,274,0,0,,,0,,,java; python; communication; kubernetes
-CH,Switzerland,supply-chain-logistics,954,455,0,0,,,0,,,sap; supply chain; ms office; führerschein
-CH,Switzerland,teacher-education,163,52,0,0,,,0,,,communication; teamwork; classroom management; data analysis
-CH,Switzerland,tech-internet,1640,639,2,1,,,0,,,azure; kubernetes; communication; python
-DE,Germany,all-roles,1726638,181188,40,18,EUR,HOUR,82754,16.0,23.0,führerschein; ms office; sap; excel
-DE,Germany,accountant,12591,4237,0,0,EUR,YEAR,788,40000.0,65000.0,excel; ms office; sap; ifrs
-DE,Germany,accounting-finance,13552,4599,1,1,EUR,YEAR,835,40000.0,65000.0,excel; ms office; sap; ifrs
-DE,Germany,ai-engineering,424,263,0,0,EUR,YEAR,21,55000.0,100000.0,python; llm; azure; docker
-DE,Germany,baker-pastry,20518,7378,0,0,EUR,HOUR,545,15.0,20.0,haccp; führerschein; teamwork; ms office
-DE,Germany,business-analyst,896,394,0,0,EUR,YEAR,48,54802.5,80000.0,sql; sap; excel; crm
-DE,Germany,care-worker,13207,3412,0,0,EUR,HOUR,567,17.125,27.0,führerschein; tiktok; teamwork; ms office
-DE,Germany,chef-hospitality,14116,5480,0,0,EUR,HOUR,325,15.5,21.01,haccp; führerschein; teamwork; ms office
-DE,Germany,construction-trades,80700,20967,0,0,EUR,HOUR,6991,18.0,24.0,führerschein; cnc; teamwork; sap
-DE,Germany,cybersecurity-qa,817,392,1,1,EUR,YEAR,51,52000.0,95000.0,azure; python; java; aws
-DE,Germany,data-ai,3066,1259,1,1,EUR,YEAR,136,55000.0,90000.0,python; sql; azure; aws
-DE,Germany,data-engineering,691,383,0,0,EUR,YEAR,24,54000.0,90000.0,python; sql; azure; aws
-DE,Germany,delivery-logistics,23334,7902,0,0,EUR,HOUR,780,16.1,21.0,führerschein; teamwork; kundenservice; haccp
-DE,Germany,design-ux,630,372,0,0,EUR,YEAR,31,35000.0,71000.0,figma; cad; communication; tiktok
-DE,Germany,devops,1089,531,0,0,EUR,YEAR,80,50000.0,88100.0,kubernetes; docker; azure; python
-DE,Germany,devops-cloud,4717,1440,0,0,EUR,YEAR,344,53000.0,82000.0,azure; kubernetes; python; docker
-DE,Germany,finance-accounting,13680,4646,1,1,EUR,YEAR,840,40000.0,65000.0,excel; ms office; sap; ifrs
-DE,Germany,fullstack-engineering,282,187,0,0,EUR,YEAR,14,56250.0,121250.0,react; javascript; typescript; java
-DE,Germany,healthcare,62202,12724,0,0,EUR,HOUR,2357,20.26,28.0,führerschein; tiktok; teamwork; ms office
-DE,Germany,hospitality,23745,8157,0,0,EUR,HOUR,579,15.0,20.0,haccp; führerschein; teamwork; ms office
-DE,Germany,hr-recruiting,3161,1332,0,0,EUR,YEAR,194,40000.0,65000.0,ms office; sap; excel; payroll
-DE,Germany,marketing,3422,1826,1,1,EUR,YEAR,163,40000.0,70000.0,seo; crm; communication; tiktok
-DE,Germany,mechanic-technician,45564,12328,0,0,EUR,HOUR,3698,18.0,24.0,führerschein; cnc; teamwork; sap
-DE,Germany,mechanical-electrical,1091,493,0,0,EUR,YEAR,70,50000.0,82700.0,cad; sap; communication; python
-DE,Germany,nurse-healthcare,43521,8027,0,0,EUR,YEAR,1412,40945.534999999996,58400.0,führerschein; tiktok; teamwork; ms office
-DE,Germany,pharmacist,799,330,0,0,EUR,YEAR,38,53250.0,75000.0,gmp; ms office; führerschein; communication
-DE,Germany,physiotherapist,9301,4274,0,0,EUR,HOUR,446,18.6,27.0,führerschein; teamwork; communication; ms office
-DE,Germany,product-management,2552,1162,1,1,EUR,YEAR,115,50000.0,93500.0,communication; excel; sap; ms office
-DE,Germany,project-management,13424,3880,0,0,EUR,YEAR,808,50000.0,85000.0,führerschein; ms office; cad; sap
-DE,Germany,sales-management,6149,2447,1,1,EUR,YEAR,329,40000.0,90000.0,crm; führerschein; ms office; salesforce
-DE,Germany,software-dev,6325,2219,4,3,EUR,YEAR,524,50000.0,85000.0,java; python; docker; javascript
-DE,Germany,software-engineering,5603,1959,3,3,EUR,YEAR,465,50000.0,83000.0,java; python; javascript; docker
-DE,Germany,supply-chain-logistics,77586,13851,0,0,EUR,HOUR,8582,15.69,19.0,führerschein; sap; ms office; supply chain
-DE,Germany,teacher-education,2683,760,0,0,EUR,YEAR,81,42000.0,71000.0,führerschein; ms office; teamwork; communication
-DE,Germany,tech-internet,12069,3376,5,4,EUR,YEAR,933,50328.0,85000.0,python; java; azure; docker
-GB,United Kingdom,all-roles,157173,14704,25865,1897,GBP,YEAR,1737,50000.0,135000.0,communication; customer service; driving licence; excel
-GB,United Kingdom,accountant,612,386,118,71,,,0,,,excel; audit; communication; gaap
-GB,United Kingdom,accounting-finance,1448,830,210,133,GBP,YEAR,23,45018.5,87500.0,communication; excel; audit; budgeting
-GB,United Kingdom,ai-engineering,329,193,49,34,GBP,YEAR,11,75000.0,125000.0,python; llm; communication; azure
-GB,United Kingdom,baker-pastry,1858,194,977,27,,,0,,,food safety; communication; food preparation; teamwork
-GB,United Kingdom,business-analyst,383,242,39,29,,,0,,,communication; data analysis; sql; excel
-GB,United Kingdom,care-worker,3258,123,620,26,,,0,,,driving licence; communication; driving license; excel
-GB,United Kingdom,chef-hospitality,905,154,183,24,,,0,,,food safety; communication; food preparation; teamwork
-GB,United Kingdom,construction-trades,3988,958,539,147,GBP,YEAR,21,80000.0,215000.0,communication; procurement; driving licence; azure
-GB,United Kingdom,cybersecurity-qa,668,358,93,56,,,0,,,communication; aws; azure; python
-GB,United Kingdom,data-ai,2289,1002,324,169,GBP,YEAR,78,60000.0,127000.0,python; communication; sql; azure
-GB,United Kingdom,data-engineering,466,284,88,53,GBP,YEAR,13,55000.0,130000.0,python; sql; data modelling; azure
-GB,United Kingdom,delivery-logistics,541,97,146,16,,,0,,,customer service; driving licence; communication; teamwork
-GB,United Kingdom,design-ux,338,231,54,35,GBP,YEAR,19,40000.0,100500.0,communication; figma; tiktok; cad
-GB,United Kingdom,devops,327,184,48,31,,,0,,,aws; kubernetes; azure; docker
-GB,United Kingdom,devops-cloud,1252,529,231,87,,,0,,,communication; aws; azure; troubleshooting
-GB,United Kingdom,finance-accounting,1676,932,229,141,GBP,YEAR,24,45027.75,90000.0,communication; excel; audit; budgeting
-GB,United Kingdom,fullstack-engineering,231,134,27,19,GBP,YEAR,23,60000.0,110000.0,communication; react; aws; python
-GB,United Kingdom,healthcare,5434,312,868,58,GBP,YEAR,8,33000.0,65625.0,communication; driving licence; patient care; customer service
-GB,United Kingdom,hospitality,2707,267,1169,32,GBP,HOUR,5,14.0,18.5,communication; food safety; customer service; teamwork
-GB,United Kingdom,hr-recruiting,288,198,34,21,GBP,YEAR,9,75000.0,185000.0,communication; payroll; project management; excel
-GB,United Kingdom,marketing,1409,926,240,152,GBP,YEAR,48,45000.0,106250.0,communication; crm; project management; seo
-GB,United Kingdom,mechanic-technician,230,132,26,20,,,0,,,communication; plumbing; troubleshooting; plc
-GB,United Kingdom,mechanical-electrical,1123,362,191,64,GBP,YEAR,7,52500.0,104000.0,communication; project management; cad; procurement
-GB,United Kingdom,nurse-healthcare,1266,137,104,23,,,0,,,communication; patient care; teamwork; excel
-GB,United Kingdom,pharmacist,135,30,7,7,GBP,YEAR,6,61250.0,66875.0,communication; patient care; reconciliation; procurement
-GB,United Kingdom,physiotherapist,131,24,33,5,,,0,,,communication; patient care; audit; payroll
-GB,United Kingdom,product-management,1230,646,167,93,GBP,YEAR,54,70000.0,130000.0,communication; llm; sql; project management
-GB,United Kingdom,project-management,1912,767,392,120,GBP,YEAR,8,40000.0,76250.0,project management; communication; procurement; supply chain
-GB,United Kingdom,sales-management,724,456,73,48,GBP,YEAR,10,72500.0,255000.0,communication; crm; customer service; salesforce
-GB,United Kingdom,software-dev,2805,1016,403,178,GBP,YEAR,169,70000.0,145000.0,communication; python; aws; java
-GB,United Kingdom,software-engineering,2367,870,350,153,GBP,YEAR,119,70000.0,150000.0,communication; python; java; aws
-GB,United Kingdom,supply-chain-logistics,1470,399,230,55,,,0,,,communication; customer service; supply chain; driving licence
-GB,United Kingdom,teacher-education,1325,838,162,76,,,0,,,communication; teamwork; customer service; classroom management
-GB,United Kingdom,tech-internet,5368,1676,817,297,GBP,YEAR,228,75000.0,150000.0,communication; python; aws; azure
-IE,Ireland,all-roles,15931,2251,1669,244,EUR,YEAR,196,58000.0,145000.0,communication; customer service; excel; project management
-IE,Ireland,accountant,72,55,4,4,,,0,,,communication; excel; audit; gaap
-IE,Ireland,accounting-finance,173,117,10,8,,,0,,,communication; audit; excel; budgeting
-IE,Ireland,ai-engineering,40,25,7,4,,,0,,,communication; llm; azure; python
-IE,Ireland,baker-pastry,203,120,59,49,,,0,,,food safety; haccp; food preparation; teamwork
-IE,Ireland,business-analyst,53,32,7,4,,,0,,,communication; excel; project management; data analysis
-IE,Ireland,care-worker,112,44,59,16,,,0,,,communication; driving licence; teamwork; driving license
-IE,Ireland,chef-hospitality,192,116,58,49,,,0,,,food safety; haccp; food preparation; teamwork
-IE,Ireland,construction-trades,723,195,83,26,EUR,YEAR,11,87000.0,120500.0,communication; welding; procurement; teamwork
-IE,Ireland,cybersecurity-qa,112,60,4,2,EUR,YEAR,6,74250.0,138700.0,communication; python; aws; azure
-IE,Ireland,data-ai,241,118,32,14,EUR,HOUR,8,88.5,197.5,communication; python; azure; sql
-IE,Ireland,data-engineering,50,33,6,4,,,0,,,python; data modelling; communication; snowflake
-IE,Ireland,delivery-logistics,51,32,17,10,,,0,,,customer service; communication; driving licence; teamwork
-IE,Ireland,design-ux,25,10,0,0,,,0,,,communication; figma; solidworks; cad
-IE,Ireland,devops,46,28,6,4,,,0,,,kubernetes; aws; troubleshooting; azure
-IE,Ireland,devops-cloud,168,100,18,11,EUR,YEAR,8,63250.0,142090.0,communication; troubleshooting; aws; azure
-IE,Ireland,finance-accounting,201,134,13,10,,,0,,,communication; audit; excel; budgeting
+AU,Australia,all-roles,52824,3938,4696,204,AUD,YEAR,69,80000.0,210000.0,communication; customer service; excel; teamwork
+AU,Australia,accountant,264,162,15,13,,,0,,,cpa; communication; excel; audit
+AU,Australia,accounting-finance,503,271,44,26,,,0,,,cpa; communication; excel; audit
+AU,Australia,ai-engineering,68,46,3,3,,,0,,,azure; python; llm; aws
+AU,Australia,baker-pastry,798,90,39,6,,,0,,,food safety; communication; food preparation; teamwork
+AU,Australia,business-analyst,309,105,28,9,,,0,,,communication; azure; data analysis; sap
+AU,Australia,care-worker,229,29,68,3,,,0,,,first aid; communication; reconciliation; customer service
+AU,Australia,chef-hospitality,627,86,39,6,,,0,,,food safety; communication; food preparation; teamwork
+AU,Australia,construction-trades,1391,403,129,37,,,0,,,communication; azure; troubleshooting; aws
+AU,Australia,cybersecurity-qa,222,87,22,11,,,0,,,communication; aws; azure; troubleshooting
+AU,Australia,data-ai,782,241,61,20,,,0,,,communication; sql; python; azure
+AU,Australia,data-engineering,162,52,18,6,,,0,,,sql; python; azure; data modelling
+AU,Australia,delivery-logistics,125,64,13,6,,,0,,,customer service; communication; forklift; first aid
+AU,Australia,design-ux,125,60,9,7,,,0,,,communication; figma; javascript; teamwork
+AU,Australia,devops,161,62,8,3,,,0,,,azure; communication; aws; docker
+AU,Australia,devops-cloud,533,181,49,13,,,0,,,communication; azure; troubleshooting; aws
+AU,Australia,finance-accounting,584,302,46,28,,,0,,,communication; cpa; excel; audit
+AU,Australia,fullstack-engineering,47,29,4,2,,,0,,,react; aws; javascript; communication
+AU,Australia,healthcare,2131,150,343,15,,,0,,,communication; patient care; teamwork; reconciliation
+AU,Australia,hospitality,1296,125,47,10,,,0,,,food safety; communication; customer service; food preparation
+AU,Australia,hr-recruiting,38,34,1,1,,,0,,,communication; payroll; project management; customer service
+AU,Australia,marketing,365,241,20,13,,,0,,,communication; crm; project management; seo
+AU,Australia,mechanic-technician,45,31,4,4,,,0,,,communication; troubleshooting; plc; plumbing
+AU,Australia,mechanical-electrical,279,101,13,7,,,0,,,communication; procurement; reconciliation; project management
+AU,Australia,nurse-healthcare,1070,106,107,11,,,0,,,communication; patient care; teamwork; reconciliation
+AU,Australia,pharmacist,15,10,0,0,,,0,,,communication; patient care; inventory management; audit
+AU,Australia,physiotherapist,210,43,28,7,,,0,,,communication; patient care; reconciliation; teamwork
+AU,Australia,product-management,236,128,9,7,,,0,,,communication; llm; reconciliation; project management
+AU,Australia,project-management,611,246,66,21,,,0,,,project management; communication; procurement; pmp
+AU,Australia,sales-management,259,171,21,11,,,0,,,communication; crm; customer service; salesforce
+AU,Australia,software-dev,577,211,49,17,,,0,,,communication; python; aws; javascript
+AU,Australia,software-engineering,511,195,46,16,,,0,,,communication; python; aws; javascript
+AU,Australia,supply-chain-logistics,294,152,28,11,,,0,,,forklift; communication; customer service; supply chain
+AU,Australia,teacher-education,521,55,2,2,,,0,,,first aid; communication; reconciliation; classroom management
+AU,Australia,tech-internet,1448,422,135,34,,,0,,,communication; aws; azure; python
+CA,Canada,all-roles,223683,44878,5732,456,CAD,HOUR,2235,19.0,37.0,communication; customer service; excel; teamwork
+CA,Canada,accountant,1195,686,26,15,CAD,YEAR,24,65000.0,102000.0,excel; cpa; communication; audit
+CA,Canada,accounting-finance,2435,1462,52,28,CAD,YEAR,33,65000.0,105000.0,excel; communication; cpa; payroll
+CA,Canada,ai-engineering,247,128,10,3,CAD,YEAR,20,100000.0,175000.0,azure; python; llm; aws
+CA,Canada,baker-pastry,7049,3914,172,25,CAD,HOUR,34,18.86,28.152500000000003,communication; food safety; food preparation; sanitation
+CA,Canada,business-analyst,713,308,15,9,,,0,,,communication; project management; excel; sql
+CA,Canada,care-worker,1891,1290,102,8,CAD,HOUR,66,20.0,25.0,communication; first aid; patient care; customer service
+CA,Canada,chef-hospitality,6159,3591,144,23,CAD,HOUR,31,18.93,28.795,communication; food safety; food preparation; sanitation
+CA,Canada,construction-trades,6932,4074,130,65,CAD,HOUR,99,23.5,45.0,communication; welding; troubleshooting; plumbing
+CA,Canada,cybersecurity-qa,315,199,13,8,CAD,YEAR,10,106350.0,195000.0,communication; aws; python; azure
+CA,Canada,data-ai,1981,813,66,26,CAD,YEAR,74,100000.0,185000.0,communication; python; sql; azure
+CA,Canada,data-engineering,352,199,19,7,CAD,YEAR,8,97625.0,176825.0,python; sql; azure; communication
+CA,Canada,delivery-logistics,2640,1790,38,31,CAD,HOURLY,11,28.165,35.31,customer service; communication; preventive maintenance; clean driving record
+CA,Canada,design-ux,437,261,22,12,CAD,YEAR,9,70000.0,135000.0,communication; figma; cad; autocad
+CA,Canada,devops,318,191,7,5,CAD,YEAR,8,94477.5,170000.0,azure; docker; communication; kubernetes
+CA,Canada,devops-cloud,771,397,21,10,CAD,YEAR,18,89932.5,186250.0,communication; azure; troubleshooting; python
+CA,Canada,finance-accounting,2578,1513,58,32,CAD,YEAR,33,65000.0,105000.0,excel; communication; cpa; audit
+CA,Canada,fullstack-engineering,311,178,10,3,CAD,YEAR,32,88000.0,190000.0,communication; javascript; react; aws
+CA,Canada,healthcare,11299,2263,450,23,CAD,HOUR,354,24.9775,54.245000000000005,communication; patient care; cad; first aid
+CA,Canada,hospitality,10780,5024,187,28,CAD,HOUR,41,18.86,27.56,communication; customer service; food safety; food preparation
+CA,Canada,hr-recruiting,288,198,10,4,CAD,YEAR,7,72500.0,135000.0,communication; excel; payroll; cad
+CA,Canada,marketing,1301,887,24,14,CAD,YEAR,39,72500.0,137500.0,communication; seo; project management; crm
+CA,Canada,mechanic-technician,811,359,29,13,,,0,,,communication; troubleshooting; plumbing; preventive maintenance
+CA,Canada,mechanical-electrical,1023,364,17,9,CAD,YEAR,21,90000.0,145000.0,communication; autocad; project management; procurement
+CA,Canada,nurse-healthcare,6159,426,121,10,CAD,HOUR,183,28.09,59.62,communication; patient care; cad; bls
+CA,Canada,pharmacist,618,110,8,5,CAD,HOUR,35,51.0,60.0,patient care; communication; customer service; cad
+CA,Canada,physiotherapist,677,240,30,4,CAD,HOUR,40,36.92,54.355000000000004,communication; patient care; teamwork; bls
+CA,Canada,product-management,929,481,30,18,CAD,YEAR,53,116000.0,223000.0,communication; cad; sql; crm
+CA,Canada,project-management,2221,966,67,24,CAD,YEAR,56,69399.0,140000.0,project management; communication; pmp; procurement
+CA,Canada,sales-management,612,393,1,1,,,0,,,communication; crm; customer service; excel
+CA,Canada,software-dev,3086,1011,67,24,CAD,YEAR,148,100000.0,195500.0,communication; java; python; aws
+CA,Canada,software-engineering,2742,906,62,24,CAD,YEAR,132,100000.0,197750.0,communication; python; java; aws
+CA,Canada,supply-chain-logistics,4401,2638,63,47,CAD,HOUR,43,18.925,25.805,communication; customer service; preventive maintenance; forklift
+CA,Canada,teacher-education,669,196,14,6,CAD,HOUR,6,21.0,29.75,communication; cad; first aid; teamwork
+CA,Canada,tech-internet,4497,1440,107,35,CAD,YEAR,185,100000.0,200000.0,communication; python; aws; azure
+CA,Canada,truck-driver,620,593,8,8,CAD,HOURLY,7,31.425,35.81,preventive maintenance; communication; customer service; clean driving record
+CH,Switzerland,all-roles,88692,10844,91,4,,,0,,,communication; sap; ms office; excel
+CH,Switzerland,accountant,361,184,0,0,,,0,,,excel; gaap; sap; ms office
+CH,Switzerland,accounting-finance,488,255,0,0,,,0,,,excel; gaap; audit; sap
+CH,Switzerland,ai-engineering,68,46,0,0,,,0,,,python; azure; llm; docker
+CH,Switzerland,baker-pastry,1395,509,0,0,,,0,,,haccp; führerschein; communication; food safety
+CH,Switzerland,business-analyst,223,129,0,0,,,0,,,communication; sql; sap; java
+CH,Switzerland,care-worker,240,93,0,0,,,0,,,führerschein; communication; payroll; tiktok
+CH,Switzerland,chef-hospitality,1210,464,0,0,,,0,,,haccp; führerschein; communication; food safety
+CH,Switzerland,construction-trades,2977,701,5,1,CHF,MONTH,11,5350.0,7400.0,führerschein; communication; azure; cnc
+CH,Switzerland,cybersecurity-qa,183,98,2,1,,,0,,,azure; communication; python; aws
+CH,Switzerland,data-ai,518,264,0,0,,,0,,,python; sql; communication; azure
+CH,Switzerland,data-engineering,81,63,0,0,,,0,,,python; sql; azure; snowflake
+CH,Switzerland,delivery-logistics,30,19,0,0,,,0,,,communication; führerschein
+CH,Switzerland,design-ux,53,32,0,0,,,0,,,figma; communication; cad; ms office
+CH,Switzerland,devops,155,84,0,0,,,0,,,kubernetes; azure; docker; java
+CH,Switzerland,devops-cloud,751,340,0,0,,,0,,,azure; kubernetes; troubleshooting; communication
+CH,Switzerland,finance-accounting,521,273,0,0,,,0,,,excel; communication; audit; gaap
+CH,Switzerland,fullstack-engineering,46,27,0,0,,,0,,,java; react; docker; javascript
+CH,Switzerland,healthcare,2132,410,0,0,,,0,,,communication; teamwork; führerschein; ms office
+CH,Switzerland,hospitality,1612,568,0,0,,,0,,,haccp; communication; führerschein; teamwork
+CH,Switzerland,hr-recruiting,87,71,0,0,,,0,,,payroll; communication; excel; ms office
+CH,Switzerland,marketing,260,157,0,0,,,0,,,communication; seo; crm; project management
+CH,Switzerland,mechanic-technician,836,357,0,0,,,0,,,cnc; sap; ms office; communication
+CH,Switzerland,mechanical-electrical,275,133,0,0,,,0,,,communication; cad; troubleshooting; python
+CH,Switzerland,nurse-healthcare,1653,299,0,0,,,0,,,communication; teamwork; ms office; iso 9001
+CH,Switzerland,pharmacist,66,31,0,0,,,0,,,iso 9001; sap; gmp; communication
+CH,Switzerland,physiotherapist,155,82,0,0,,,0,,,patient care; teamwork
+CH,Switzerland,product-management,346,200,0,0,,,0,,,communication; excel; sap; supply chain
+CH,Switzerland,project-management,2395,891,1,1,CHF,YEAR,10,99125.0,140000.0,cad; communication; ms office; project management
+CH,Switzerland,sales-management,275,189,0,0,,,0,,,crm; communication; ms office; salesforce
+CH,Switzerland,software-dev,702,306,0,0,,,0,,,java; python; communication; kubernetes
+CH,Switzerland,software-engineering,617,278,0,0,,,0,,,java; python; communication; kubernetes
+CH,Switzerland,supply-chain-logistics,954,457,0,0,,,0,,,sap; supply chain; ms office; führerschein
+CH,Switzerland,teacher-education,167,54,0,0,,,0,,,communication; teamwork; classroom management; data analysis
+CH,Switzerland,tech-internet,1684,642,2,1,,,0,,,azure; kubernetes; communication; python
+DE,Germany,all-roles,1727775,182141,34,17,EUR,HOUR,82536,16.0,23.0,führerschein; ms office; sap; excel
+DE,Germany,accountant,12142,4251,0,0,EUR,YEAR,786,40000.0,65000.0,excel; ms office; sap; ifrs
+DE,Germany,accounting-finance,13067,4611,1,1,EUR,YEAR,831,40000.0,65000.0,excel; ms office; sap; ifrs
+DE,Germany,ai-engineering,429,268,0,0,EUR,YEAR,21,55000.0,100000.0,python; llm; azure; docker
+DE,Germany,baker-pastry,20637,7416,0,0,EUR,HOUR,552,15.0,20.0,haccp; führerschein; teamwork; ms office
+DE,Germany,business-analyst,882,402,0,0,EUR,YEAR,45,55070.0,80000.0,sql; sap; excel; crm
+DE,Germany,care-worker,13406,3483,0,0,EUR,HOUR,572,17.1325,27.0,führerschein; tiktok; teamwork; ms office
+DE,Germany,chef-hospitality,14208,5521,0,0,EUR,HOUR,327,15.5,21.17,haccp; führerschein; teamwork; ms office
+DE,Germany,construction-trades,80758,21032,0,0,EUR,HOUR,6925,18.0,24.0,führerschein; cnc; teamwork; sap
+DE,Germany,cybersecurity-qa,821,400,1,1,EUR,YEAR,54,52000.0,100000.0,azure; python; java; aws
+DE,Germany,data-ai,3042,1264,1,1,EUR,YEAR,132,55000.0,90000.0,python; sql; azure; aws
+DE,Germany,data-engineering,679,373,0,0,EUR,YEAR,24,54000.0,90000.0,python; sql; azure; aws
+DE,Germany,delivery-logistics,23417,7906,0,0,EUR,HOUR,776,16.1,21.0,führerschein; teamwork; kundenservice; haccp
+DE,Germany,design-ux,635,375,0,0,EUR,YEAR,33,35000.0,70000.0,figma; cad; communication; tiktok
+DE,Germany,devops,1116,533,0,0,EUR,YEAR,79,50000.0,88200.0,kubernetes; docker; azure; aws
+DE,Germany,devops-cloud,4673,1446,0,0,EUR,YEAR,343,52700.0,80520.0,azure; kubernetes; docker; python
+DE,Germany,finance-accounting,13193,4659,1,1,EUR,YEAR,836,40000.0,65000.0,excel; ms office; sap; ifrs
+DE,Germany,fullstack-engineering,272,181,0,0,EUR,YEAR,12,54750.0,113750.0,react; javascript; typescript; java
+DE,Germany,healthcare,63534,12935,0,0,EUR,HOUR,2367,20.265,28.0,führerschein; tiktok; teamwork; ms office
+DE,Germany,hospitality,23863,8203,0,0,EUR,HOUR,584,15.0,20.0,haccp; führerschein; teamwork; ms office
+DE,Germany,hr-recruiting,3072,1342,0,0,EUR,YEAR,198,40000.0,65000.0,ms office; sap; excel; payroll
+DE,Germany,marketing,3428,1843,1,1,EUR,YEAR,165,40000.0,70000.0,seo; crm; communication; tiktok
+DE,Germany,mechanic-technician,45595,12360,0,0,EUR,HOUR,3678,18.0,24.0,führerschein; cnc; teamwork; sap
+DE,Germany,mechanical-electrical,1086,496,0,0,EUR,YEAR,71,50000.0,82400.0,cad; communication; sap; python
+DE,Germany,nurse-healthcare,44631,8204,0,0,EUR,YEAR,1482,40970.07,58400.0,führerschein; tiktok; teamwork; ms office
+DE,Germany,pharmacist,779,336,0,0,EUR,YEAR,40,52915.14,75125.805,gmp; ms office; führerschein; communication
+DE,Germany,physiotherapist,9375,4329,0,0,EUR,HOUR,448,18.9,27.0,führerschein; teamwork; ms office; communication
+DE,Germany,product-management,2544,1183,1,1,EUR,YEAR,118,50000.0,94250.0,communication; sap; excel; ms office
+DE,Germany,project-management,13485,3920,0,0,EUR,YEAR,811,50000.0,85000.0,führerschein; ms office; cad; sap
+DE,Germany,sales-management,6200,2468,1,1,EUR,YEAR,327,40000.0,90000.0,crm; führerschein; ms office; salesforce
+DE,Germany,software-dev,6311,2214,3,2,EUR,YEAR,514,50000.0,85000.0,java; python; docker; javascript
+DE,Germany,software-engineering,5594,1961,2,2,EUR,YEAR,458,50000.0,81500.0,java; python; docker; javascript
+DE,Germany,supply-chain-logistics,77533,13877,0,0,EUR,HOUR,8551,15.69,19.0,führerschein; sap; ms office; supply chain
+DE,Germany,teacher-education,2808,796,0,0,EUR,YEAR,82,42000.0,71750.0,führerschein; ms office; teamwork; communication
+DE,Germany,tech-internet,12006,3380,4,3,EUR,YEAR,924,50000.0,85000.0,python; java; azure; docker
+GB,United Kingdom,all-roles,159691,14711,25945,1925,GBP,YEAR,1965,50000.0,130000.0,communication; customer service; driving licence; excel
+GB,United Kingdom,accountant,611,387,112,66,,,0,,,excel; audit; communication; gaap
+GB,United Kingdom,accounting-finance,1454,837,210,131,GBP,YEAR,22,45000.0,88750.0,excel; communication; audit; budgeting
+GB,United Kingdom,ai-engineering,323,193,48,33,,,0,,,python; llm; communication; azure
+GB,United Kingdom,baker-pastry,1900,226,979,28,,,0,,,food safety; communication; food preparation; teamwork
+GB,United Kingdom,business-analyst,408,257,44,33,,,0,,,communication; data analysis; sql; excel
+GB,United Kingdom,care-worker,4015,122,634,27,GBP,YEAR,15,23654.434999999998,26905.17,driving licence; communication; driving license; excel
+GB,United Kingdom,chef-hospitality,923,166,177,22,,,0,,,food safety; communication; food preparation; teamwork
+GB,United Kingdom,construction-trades,4051,991,544,149,GBP,YEAR,23,85000.0,202500.0,communication; procurement; driving licence; azure
+GB,United Kingdom,cybersecurity-qa,699,370,100,61,,,0,,,communication; aws; azure; python
+GB,United Kingdom,data-ai,2302,1010,333,170,GBP,YEAR,74,65500.0,130000.0,python; communication; sql; azure
+GB,United Kingdom,data-engineering,467,287,94,55,GBP,YEAR,12,66250.0,132500.0,python; sql; data modelling; azure
+GB,United Kingdom,delivery-logistics,544,97,148,16,,,0,,,customer service; driving licence; communication; teamwork
+GB,United Kingdom,design-ux,353,234,54,33,GBP,YEAR,20,40000.0,100250.0,communication; figma; tiktok; cad
+GB,United Kingdom,devops,358,194,55,35,,,0,,,aws; kubernetes; azure; docker
+GB,United Kingdom,devops-cloud,1300,543,240,93,,,0,,,communication; aws; azure; troubleshooting
+GB,United Kingdom,finance-accounting,1694,939,228,140,GBP,YEAR,23,45000.0,90000.0,communication; excel; audit; budgeting
+GB,United Kingdom,fullstack-engineering,237,137,26,19,GBP,YEAR,23,60000.0,110000.0,aws; communication; react; python
+GB,United Kingdom,healthcare,6205,316,884,59,GBP,YEAR,24,25301.25,32640.0,communication; driving licence; patient care; customer service
+GB,United Kingdom,hospitality,2759,303,1167,32,GBP,HOUR,5,14.0,18.5,communication; food safety; customer service; teamwork
+GB,United Kingdom,hr-recruiting,276,188,28,20,GBP,YEAR,9,75000.0,185000.0,communication; payroll; excel; project management
+GB,United Kingdom,marketing,1404,919,234,145,GBP,YEAR,45,45000.0,110000.0,communication; crm; project management; seo
+GB,United Kingdom,mechanic-technician,242,135,22,19,,,0,,,communication; plumbing; plc; troubleshooting
+GB,United Kingdom,mechanical-electrical,1146,372,194,65,GBP,YEAR,7,52500.0,104000.0,communication; project management; cad; procurement
+GB,United Kingdom,nurse-healthcare,1277,142,109,24,,,0,,,communication; patient care; teamwork; excel
+GB,United Kingdom,pharmacist,134,30,6,6,GBP,YEAR,6,61250.0,66875.0,communication; patient care; reconciliation; procurement
+GB,United Kingdom,physiotherapist,130,24,33,5,,,0,,,communication; patient care; audit; payroll
+GB,United Kingdom,product-management,1252,655,177,97,GBP,YEAR,54,70000.0,130000.0,communication; llm; sql; project management
+GB,United Kingdom,project-management,1940,779,404,122,GBP,YEAR,8,40000.0,76250.0,project management; communication; procurement; supply chain
+GB,United Kingdom,sales-management,724,450,78,49,GBP,YEAR,10,72500.0,255000.0,communication; crm; customer service; salesforce
+GB,United Kingdom,software-dev,2848,1033,419,182,GBP,YEAR,168,70000.0,145000.0,communication; python; aws; java
+GB,United Kingdom,software-engineering,2399,889,364,156,GBP,YEAR,118,70031.25,150000.0,communication; python; java; aws
+GB,United Kingdom,supply-chain-logistics,1463,392,235,55,,,0,,,communication; customer service; supply chain; driving licence
+GB,United Kingdom,teacher-education,1278,796,154,71,,,0,,,communication; customer service; teamwork; classroom management
+GB,United Kingdom,tech-internet,5493,1710,849,308,GBP,YEAR,226,80000.0,150000.0,communication; aws; python; azure
+IE,Ireland,all-roles,15867,2264,1670,248,EUR,YEAR,217,55000.0,142000.0,communication; customer service; excel; project management
+IE,Ireland,accountant,76,57,4,4,,,0,,,communication; excel; audit; gaap
+IE,Ireland,accounting-finance,179,120,10,8,,,0,,,communication; audit; excel; cpa
+IE,Ireland,ai-engineering,39,25,7,4,,,0,,,communication; llm; azure; python
+IE,Ireland,baker-pastry,203,121,59,49,,,0,,,food safety; haccp; food preparation; teamwork
+IE,Ireland,business-analyst,54,34,7,4,,,0,,,communication; excel; project management; data analysis
+IE,Ireland,care-worker,111,43,59,16,,,0,,,communication; driving licence; teamwork; driving license
+IE,Ireland,chef-hospitality,192,117,58,49,,,0,,,food safety; haccp; food preparation; teamwork
+IE,Ireland,construction-trades,717,193,81,26,EUR,YEAR,11,87000.0,120500.0,communication; welding; procurement; teamwork
+IE,Ireland,cybersecurity-qa,115,61,4,2,EUR,YEAR,6,74250.0,138700.0,communication; python; aws; azure
+IE,Ireland,data-ai,240,118,31,14,EUR,HOUR,8,88.5,197.5,communication; python; sql; azure
+IE,Ireland,data-engineering,49,32,6,4,,,0,,,python; data modelling; communication; snowflake
+IE,Ireland,delivery-logistics,52,33,18,11,,,0,,,customer service; communication; driving licence; teamwork
+IE,Ireland,design-ux,26,10,0,0,,,0,,,communication; figma; solidworks; cad
+IE,Ireland,devops,44,26,6,4,,,0,,,kubernetes; aws; troubleshooting; azure
+IE,Ireland,devops-cloud,164,98,18,11,EUR,YEAR,8,63250.0,142090.0,communication; troubleshooting; aws; azure
+IE,Ireland,finance-accounting,204,135,12,10,,,0,,,communication; audit; excel; cpa
 IE,Ireland,fullstack-engineering,36,22,5,3,,,0,,,aws; communication; java; python
-IE,Ireland,healthcare,446,79,62,18,,,0,,,communication; patient care; driving licence; customer service
-IE,Ireland,hospitality,282,138,64,50,,,0,,,food safety; haccp; communication; food preparation
-IE,Ireland,hr-recruiting,41,31,11,5,,,0,,,communication; crm; aws; azure
-IE,Ireland,marketing,94,61,18,8,,,0,,,communication; crm; seo; salesforce
-IE,Ireland,mechanic-technician,47,34,3,3,,,0,,,troubleshooting; communication; gmp; excel
-IE,Ireland,mechanical-electrical,151,62,11,7,,,0,,,communication; troubleshooting; autocad; project management
-IE,Ireland,nurse-healthcare,179,20,3,2,,,0,,,communication; patient care; clinical assessment; driving licence
-IE,Ireland,pharmacist,87,5,0,0,,,0,,,communication; patient care; customer service; stock control
+IE,Ireland,healthcare,443,79,61,17,,,0,,,communication; patient care; driving licence; teamwork
+IE,Ireland,hospitality,282,139,64,50,,,0,,,food safety; haccp; communication; food preparation
+IE,Ireland,hr-recruiting,41,31,10,5,,,0,,,communication; crm; aws; azure
+IE,Ireland,marketing,90,60,18,8,,,0,,,communication; crm; seo; salesforce
+IE,Ireland,mechanic-technician,51,37,6,5,,,0,,,troubleshooting; communication; gmp; excel
+IE,Ireland,mechanical-electrical,148,62,10,7,,,0,,,communication; troubleshooting; project management; autocad
+IE,Ireland,nurse-healthcare,178,20,2,1,,,0,,,communication; patient care; clinical assessment; driving licence
+IE,Ireland,pharmacist,86,5,0,0,,,0,,,communication; patient care; customer service; stock control
 IE,Ireland,physiotherapist,15,4,0,0,,,0,,,driving licence; communication
-IE,Ireland,product-management,162,69,19,4,EUR,YEAR,7,82800.0,186400.0,communication; llm; reconciliation; project management
-IE,Ireland,project-management,295,130,40,14,,,0,,,project management; communication; procurement; supply chain
-IE,Ireland,sales-management,59,42,4,2,,,0,,,communication; crm; salesforce; customer service
-IE,Ireland,software-dev,553,152,77,14,EUR,YEAR,17,87300.0,145000.0,communication; java; aws; python
-IE,Ireland,software-engineering,498,140,72,12,EUR,YEAR,14,87300.0,144030.0,communication; java; aws; python
-IE,Ireland,supply-chain-logistics,117,69,19,12,,,0,,,communication; customer service; forklift; supply chain
-IE,Ireland,tech-internet,896,256,108,22,EUR,YEAR,33,75000.0,145000.0,communication; aws; java; python
-NL,Netherlands,all-roles,343222,6403,5053,546,EUR,MONTH,133,2700.0,5300.0,rijbewijs; logistiek; communication; teamwork
-NL,Netherlands,accountant,1627,100,8,7,,,0,,,audit; rijbewijs; excel; boekhouding
-NL,Netherlands,accounting-finance,2122,184,32,18,,,0,,,audit; rijbewijs; excel; communication
-NL,Netherlands,ai-engineering,201,61,15,9,,,0,,,llm; python; azure; aws
-NL,Netherlands,baker-pastry,3747,705,41,15,,,0,,,haccp; teamwork; food safety; communication
-NL,Netherlands,business-analyst,116,47,8,6,,,0,,,communication; excel; sql; supply chain
-NL,Netherlands,care-worker,5818,103,10,2,,,0,,,rijbewijs; teamwork; logistiek; klantenservice
-NL,Netherlands,chef-hospitality,3378,679,40,14,,,0,,,haccp; teamwork; food preparation; food safety
-NL,Netherlands,construction-trades,10839,453,110,41,EUR,MONTH,5,2900.0,3900.0,rijbewijs; plc; azure; communication
-NL,Netherlands,cybersecurity-qa,337,102,23,19,,,0,,,azure; communication; python; aws
-NL,Netherlands,data-ai,1324,296,72,40,EUR,HOUR,10,64.75,158.75,python; azure; sql; power bi
-NL,Netherlands,data-engineering,466,113,22,17,,,0,,,azure; python; sql; power bi
-NL,Netherlands,delivery-logistics,4923,92,14,7,,,0,,,rijbewijs; logistiek; driving licence; teamwork
-NL,Netherlands,design-ux,209,54,15,12,,,0,,,figma; communication; seo; crm
-NL,Netherlands,devops,355,91,24,18,,,0,,,kubernetes; azure; docker; python
-NL,Netherlands,devops-cloud,944,199,55,40,,,0,,,azure; kubernetes; python; docker
-NL,Netherlands,finance-accounting,2187,205,37,20,,,0,,,audit; rijbewijs; excel; communication
-NL,Netherlands,fullstack-engineering,140,57,14,11,,,0,,,react; typescript; java; python
-NL,Netherlands,healthcare,9929,161,16,5,,,0,,,rijbewijs; teamwork; logistiek; communication
-NL,Netherlands,hospitality,5102,746,48,18,,,0,,,haccp; teamwork; communication; food safety
-NL,Netherlands,hr-recruiting,1530,200,14,11,,,0,,,logistiek; communication; payroll; rijbewijs
-NL,Netherlands,marketing,768,259,59,42,,,0,,,seo; communication; crm; tiktok
-NL,Netherlands,mechanic-technician,2636,165,39,13,,,0,,,rijbewijs; plc; logistiek; troubleshooting
-NL,Netherlands,mechanical-electrical,2671,152,37,26,,,0,,,cad; plc; solidworks; autocad
-NL,Netherlands,nurse-healthcare,3689,93,1,1,,,0,,,rijbewijs; teamwork; cad; bls
-NL,Netherlands,pharmacist,78,8,1,1,,,0,,,communication; logistiek; gmp; iso 9001
-NL,Netherlands,physiotherapist,318,17,0,0,,,0,,,rijbewijs; bls; patient care
-NL,Netherlands,product-management,578,171,58,35,,,0,,,communication; supply chain; excel; llm
-NL,Netherlands,project-management,5388,336,66,30,,,0,,,rijbewijs; project management; logistiek; communication
-NL,Netherlands,sales-management,438,156,23,16,,,0,,,crm; communication; rijbewijs; salesforce
-NL,Netherlands,software-dev,1993,306,114,68,EUR,YEAR,7,56000.0,142500.0,plc; python; java; communication
-NL,Netherlands,software-engineering,1695,240,82,52,,,0,,,plc; python; java; azure
-NL,Netherlands,supply-chain-logistics,15033,409,80,30,,,0,,,logistiek; rijbewijs; supply chain; teamwork
-NL,Netherlands,teacher-education,3811,39,8,1,,,0,,,logistiek; rijbewijs; communication; bls
-NL,Netherlands,tech-internet,3435,525,217,108,EUR,YEAR,14,50500.0,101500.0,plc; azure; python; kubernetes
-NZ,New Zealand,all-roles,6456,1015,1162,119,NZD,YEAR,13,80800.0,180000.0,communication; customer service; teamwork; excel
-NZ,New Zealand,accountant,47,31,9,6,,,0,,,excel; cpa; budgeting; audit
-NZ,New Zealand,accounting-finance,87,54,14,9,,,0,,,audit; excel; communication; cpa
-NZ,New Zealand,baker-pastry,93,29,20,3,,,0,,,food safety; communication; customer service; stock control
-NZ,New Zealand,business-analyst,20,16,6,4,,,0,,,communication; sql; azure; project management
-NZ,New Zealand,care-worker,15,2,0,0,,,0,,,communication; teamwork; driving licence
-NZ,New Zealand,chef-hospitality,67,25,9,2,,,0,,,food safety; communication; stock control; food preparation
-NZ,New Zealand,construction-trades,157,78,27,9,,,0,,,communication; troubleshooting; azure; customer service
-NZ,New Zealand,cybersecurity-qa,20,9,1,1,,,0,,,communication; python; azure; gcp
-NZ,New Zealand,data-ai,66,44,14,7,,,0,,,communication; python; azure; sql
-NZ,New Zealand,data-engineering,15,14,2,2,,,0,,,data modelling; python; snowflake; azure
-NZ,New Zealand,delivery-logistics,28,11,3,2,,,0,,,communication; customer service; forklift; clean driving record
-NZ,New Zealand,devops-cloud,33,18,6,2,,,0,,,communication; aws; troubleshooting; azure
-NZ,New Zealand,finance-accounting,93,59,15,9,,,0,,,excel; audit; communication; cpa
-NZ,New Zealand,fullstack-engineering,15,11,4,3,,,0,,,communication; react; aws; azure
-NZ,New Zealand,healthcare,179,37,18,8,,,0,,,communication; patient care; teamwork; clinical assessment
-NZ,New Zealand,hospitality,159,39,25,3,,,0,,,food safety; communication; customer service; stock control
-NZ,New Zealand,marketing,28,21,6,2,,,0,,,communication; crm; seo; customer service
-NZ,New Zealand,mechanic-technician,16,12,4,2,,,0,,,communication; teamwork; hvac; plc
-NZ,New Zealand,mechanical-electrical,57,30,9,4,,,0,,,communication; project management; python; troubleshooting
-NZ,New Zealand,nurse-healthcare,100,30,17,8,,,0,,,communication; clinical assessment; patient care; teamwork
-NZ,New Zealand,product-management,19,16,5,5,,,0,,,communication; payroll; aws; docker
-NZ,New Zealand,project-management,66,41,17,8,,,0,,,project management; communication; procurement; pmp
-NZ,New Zealand,sales-management,36,22,4,2,,,0,,,communication; crm; excel; driving licence
-NZ,New Zealand,software-dev,95,46,21,9,,,0,,,communication; aws; azure; react
-NZ,New Zealand,software-engineering,72,34,18,7,,,0,,,communication; azure; aws; react
-NZ,New Zealand,supply-chain-logistics,63,34,9,6,,,0,,,communication; customer service; forklift; teamwork
-NZ,New Zealand,teacher-education,47,13,5,2,,,0,,,first aid; communication
-NZ,New Zealand,tech-internet,168,72,33,12,,,0,,,communication; aws; azure; python
-SG,Singapore,all-roles,116590,17627,228,19,SGD,MONTH,72755,2700.0,7000.0,communication; excel; troubleshooting; customer service
-SG,Singapore,accountant,651,354,0,0,SGD,MONTH,359,3725.0,6500.0,excel; audit; communication; reconciliation
-SG,Singapore,accounting-finance,1523,765,1,1,SGD,MONTH,965,2700.0,7000.0,excel; audit; communication; budgeting
-SG,Singapore,ai-engineering,322,158,1,1,SGD,MONTH,98,5000.0,12000.0,python; llm; communication; docker
-SG,Singapore,baker-pastry,1717,871,1,1,SGD,MONTH,1392,2500.0,5725.0,food preparation; food safety; sanitation; communication
-SG,Singapore,business-analyst,678,271,4,1,SGD,MONTH,336,5000.0,10000.0,communication; project management; excel; data analysis
-SG,Singapore,care-worker,129,42,0,0,,,0,,,patient care; communication; food safety; classroom management
-SG,Singapore,chef-hospitality,1415,725,0,0,SGD,MONTH,1121,2600.0,6000.0,food preparation; food safety; sanitation; communication
-SG,Singapore,construction-trades,2771,1354,5,1,SGD,MONTH,2091,3000.0,6500.0,communication; procurement; excel; autocad
-SG,Singapore,cybersecurity-qa,453,265,0,0,SGD,MONTH,258,4000.0,10500.0,communication; python; troubleshooting; audit
-SG,Singapore,data-ai,2209,650,15,2,SGD,MONTH,657,5000.0,11500.0,communication; python; sql; llm
-SG,Singapore,data-engineering,388,200,1,1,SGD,MONTH,107,5000.0,11000.0,python; sql; data modelling; spark
-SG,Singapore,delivery-logistics,333,242,0,0,SGD,MONTH,328,2475.0,5000.0,driving license; driving licence; communication; clean driving record
-SG,Singapore,design-ux,484,319,0,0,SGD,MONTH,237,2800.0,6000.0,communication; autocad; figma; project management
-SG,Singapore,devops,270,138,0,0,SGD,MONTH,159,4900.0,10000.0,docker; kubernetes; aws; azure
-SG,Singapore,devops-cloud,1211,447,0,0,SGD,MONTH,712,4300.0,9000.0,troubleshooting; communication; azure; aws
-SG,Singapore,finance-accounting,1657,832,1,1,SGD,MONTH,993,2700.0,7000.0,excel; audit; communication; budgeting
-SG,Singapore,fullstack-engineering,325,141,0,0,SGD,MONTH,188,5500.0,10500.0,communication; aws; azure; docker
-SG,Singapore,healthcare,3091,402,0,0,SGD,MONTH,2732,3000.0,7000.0,communication; patient care; teamwork; customer service
-SG,Singapore,hospitality,2524,1138,1,1,SGD,MONTH,2084,2500.0,5300.0,food safety; food preparation; communication; sanitation
-SG,Singapore,hr-recruiting,340,218,0,0,SGD,MONTH,234,3500.0,8000.0,communication; payroll; excel; budgeting
-SG,Singapore,marketing,947,576,0,0,SGD,MONTH,536,3275.0,8625.0,communication; seo; project management; crm
-SG,Singapore,mechanic-technician,195,122,0,0,SGD,MONTH,138,2300.0,4000.0,troubleshooting; preventive maintenance; communication; plc
-SG,Singapore,mechanical-electrical,1043,462,0,0,SGD,MONTH,705,3000.0,7000.0,communication; troubleshooting; cad; autocad
-SG,Singapore,nurse-healthcare,1858,186,0,0,SGD,MONTH,1714,2905.0,6000.0,patient care; communication; teamwork; clinical assessment
-SG,Singapore,pharmacist,222,36,0,0,SGD,MONTH,206,3000.0,5150.0,communication; reconciliation; patient care; gmp
-SG,Singapore,physiotherapist,196,72,0,0,SGD,MONTH,174,3910.0,8000.0,communication; patient care; clinical assessment; teamwork
-SG,Singapore,product-management,766,302,2,1,SGD,MONTH,143,5000.0,12000.0,communication; data analysis; project management; sql
-SG,Singapore,project-management,2096,1008,0,0,SGD,MONTH,1474,5000.0,11000.0,project management; communication; procurement; pmp
-SG,Singapore,sales-management,1021,499,0,0,SGD,MONTH,540,4000.0,9500.0,communication; crm; customer service; procurement
-SG,Singapore,software-dev,2179,625,6,4,SGD,MONTH,928,5000.0,11000.0,communication; java; python; aws
-SG,Singapore,software-engineering,1721,541,6,4,SGD,MONTH,734,4500.0,11500.0,communication; java; python; aws
-SG,Singapore,supply-chain-logistics,964,550,1,1,SGD,MONTH,710,2000.0,5000.0,supply chain; communication; forklift; driving license
-SG,Singapore,teacher-education,1507,514,1,1,SGD,MONTH,1218,2200.0,5000.0,communication; classroom management; teamwork; lesson planning
-SG,Singapore,tech-internet,4085,1026,6,4,SGD,MONTH,1998,4500.0,10500.0,communication; troubleshooting; java; python
-US,United States,all-roles,3169096,108210,378821,6627,USD,HOUR,168165,16.0,30.0,communication; customer service; patient care; teamwork
-US,United States,accountant,7586,4623,936,527,USD,YEAR,1278,62032.375,110000.0,excel; communication; gaap; cpa
-US,United States,accounting-finance,18123,8343,2334,974,USD,YEAR,2352,65000.0,130000.0,excel; communication; audit; cpa
-US,United States,ai-engineering,2103,1154,342,180,USD,YEAR,522,125000.0,278000.0,python; llm; aws; communication
-US,United States,baker-pastry,46000,5481,1567,142,USD,HOUR,4276,15.0,21.5,sanitation; food safety; food preparation; teamwork
-US,United States,business-analyst,3550,1792,815,344,USD,YEAR,397,73000.0,140000.0,communication; sql; excel; project management
-US,United States,care-worker,22537,2874,1275,64,USD,HOUR,7288,15.0,21.0,communication; teamwork; first aid; budgeting
-US,United States,chef-hospitality,35059,4936,1213,130,USD,HOUR,3200,16.0,22.0,sanitation; food safety; food preparation; communication
-US,United States,construction-trades,46327,10573,6332,1093,USD,HOUR,3154,20.0,45.0,communication; troubleshooting; customer service; teamwork
-US,United States,cybersecurity-qa,4868,2158,993,400,USD,YEAR,1046,127000.0,260000.0,communication; aws; python; azure
-US,United States,data-ai,17240,5769,3749,993,USD,YEAR,2916,100000.0,250000.0,python; communication; sql; data analysis
-US,United States,data-engineering,3032,1539,555,266,USD,YEAR,546,110000.0,227650.0,python; sql; communication; azure
-US,United States,delivery-logistics,11542,2720,1177,168,USD,HOUR,592,18.0,28.525,customer service; communication; clean driving record; forklift
-US,United States,design-ux,3879,1911,463,237,USD,YEAR,538,70304.0,200000.0,communication; figma; project management; customer service
-US,United States,devops,2241,1031,380,175,USD,YEAR,234,120000.0,219500.0,kubernetes; docker; aws; troubleshooting
-US,United States,devops-cloud,16430,4135,2373,640,USD,YEAR,1726,100000.0,210000.0,communication; troubleshooting; python; azure
-US,United States,finance-accounting,19877,8791,2577,1021,USD,YEAR,2528,65000.0,135000.0,communication; excel; audit; cpa
-US,United States,fullstack-engineering,2176,918,279,123,USD,YEAR,381,110000.0,230000.0,docker; azure; java; aws
-US,United States,healthcare,241148,11610,28203,619,USD,HOUR,15854,17.0,47.0,patient care; communication; bls; teamwork
-US,United States,hospitality,80840,7263,2853,198,USD,HOUR,6687,15.0,21.0,sanitation; communication; food safety; customer service
-US,United States,hr-recruiting,5644,2907,1153,378,USD,YEAR,1031,70000.0,195850.0,communication; customer service; excel; payroll
-US,United States,marketing,11417,5867,1613,740,USD,YEAR,2268,75000.0,190000.0,communication; project management; crm; seo
-US,United States,mechanic-technician,19313,5185,2205,389,USD,HOUR,2032,19.0,30.0,troubleshooting; plumbing; hvac; preventive maintenance
-US,United States,mechanical-electrical,16584,3959,2872,623,USD,YEAR,1639,95000.0,200000.0,communication; troubleshooting; cad; autocad
-US,United States,nurse-healthcare,117889,7143,15058,409,USD,HOUR,4765,31.5,55.0,patient care; bls; communication; teamwork
-US,United States,pharmacist,16230,1019,1507,121,USD,HOUR,123,55.0,76.91499999999999,patient care; customer service; communication; inventory management
-US,United States,physiotherapist,28535,2149,3323,130,USD,HOUR,1122,40.0,77.0,patient care; communication; bls; teamwork
-US,United States,product-management,11691,4126,2778,813,USD,YEAR,2687,132250.0,265000.0,communication; supply chain; project management; sql
-US,United States,project-management,28073,7419,3792,973,USD,YEAR,2569,75000.0,155000.0,project management; communication; procurement; pmp
-US,United States,sales-management,14328,3922,3985,379,USD,YEAR,1579,60000.0,180000.0,communication; customer service; crm; teamwork
-US,United States,software-dev,30957,6476,6930,1047,USD,YEAR,6876,136000.0,280000.0,communication; python; java; aws
-US,United States,software-engineering,28173,5852,6589,987,USD,YEAR,6160,137216.25,282000.0,communication; python; java; aws
-US,United States,supply-chain-logistics,31806,6769,4760,545,USD,HOUR,1728,18.0,26.0,forklift; communication; customer service; supply chain
-US,United States,teacher-education,43079,6204,4628,359,USD,HOUR,4794,16.0,24.0,communication; classroom management; first aid; teamwork
-US,United States,tech-internet,56797,10201,11300,1591,USD,YEAR,10641,130000.0,275000.0,communication; python; troubleshooting; aws
+IE,Ireland,product-management,165,72,24,6,EUR,YEAR,6,81400.0,189200.0,communication; llm; reconciliation; project management
+IE,Ireland,project-management,293,131,40,14,,,0,,,project management; communication; procurement; supply chain
+IE,Ireland,sales-management,63,43,4,2,,,0,,,communication; crm; customer service; salesforce
+IE,Ireland,software-dev,548,153,73,14,EUR,YEAR,16,87300.0,149375.0,communication; java; aws; python
+IE,Ireland,software-engineering,494,142,69,13,EUR,YEAR,14,87300.0,144030.0,java; communication; aws; python
+IE,Ireland,supply-chain-logistics,117,69,20,13,,,0,,,communication; customer service; forklift; supply chain
+IE,Ireland,tech-internet,892,251,105,22,EUR,YEAR,33,80000.0,145000.0,communication; aws; java; python
+NL,Netherlands,all-roles,374138,6658,5172,568,EUR,YEAR,135,44000.0,97800.0,rijbewijs; logistiek; communication; teamwork
+NL,Netherlands,accountant,1740,102,8,7,,,0,,,audit; rijbewijs; excel; boekhouding
+NL,Netherlands,accounting-finance,2260,187,32,18,,,0,,,audit; rijbewijs; excel; communication
+NL,Netherlands,ai-engineering,208,63,15,9,,,0,,,llm; python; azure; aws
+NL,Netherlands,baker-pastry,4016,738,40,15,,,0,,,haccp; teamwork; food safety; communication
+NL,Netherlands,business-analyst,131,52,8,6,,,0,,,communication; excel; supply chain; sql
+NL,Netherlands,care-worker,6108,105,10,2,,,0,,,rijbewijs; teamwork; logistiek; klantenservice
+NL,Netherlands,chef-hospitality,3629,711,39,14,,,0,,,haccp; teamwork; food preparation; food safety
+NL,Netherlands,construction-trades,12190,479,124,43,EUR,MONTH,5,2900.0,3900.0,rijbewijs; plc; azure; communication
+NL,Netherlands,cybersecurity-qa,359,100,22,17,,,0,,,azure; python; communication; aws
+NL,Netherlands,data-ai,1396,307,69,40,EUR,HOUR,10,64.75,158.75,python; azure; sql; power bi
+NL,Netherlands,data-engineering,486,117,19,16,,,0,,,azure; sql; python; power bi
+NL,Netherlands,delivery-logistics,5360,99,14,7,,,0,,,rijbewijs; logistiek; teamwork; driving licence
+NL,Netherlands,design-ux,215,55,15,12,,,0,,,figma; communication; seo; crm
+NL,Netherlands,devops,388,108,24,18,,,0,,,kubernetes; azure; docker; python
+NL,Netherlands,devops-cloud,1035,222,55,41,EUR,YEAR,5,50000.0,91000.0,azure; kubernetes; python; docker
+NL,Netherlands,finance-accounting,2326,207,38,20,,,0,,,audit; rijbewijs; excel; communication
+NL,Netherlands,fullstack-engineering,149,59,14,11,,,0,,,react; typescript; java; javascript
+NL,Netherlands,healthcare,10467,164,17,5,,,0,,,rijbewijs; teamwork; logistiek; communication
+NL,Netherlands,hospitality,5461,781,47,18,,,0,,,haccp; teamwork; communication; customer service
+NL,Netherlands,hr-recruiting,1672,205,14,11,,,0,,,logistiek; communication; payroll; rijbewijs
+NL,Netherlands,marketing,794,257,60,43,,,0,,,seo; communication; crm; tiktok
+NL,Netherlands,mechanic-technician,2897,177,43,14,,,0,,,rijbewijs; plc; logistiek; troubleshooting
+NL,Netherlands,mechanical-electrical,2998,163,40,29,,,0,,,cad; plc; solidworks; autocad
+NL,Netherlands,nurse-healthcare,3927,94,1,1,,,0,,,rijbewijs; teamwork; cad; bls
+NL,Netherlands,pharmacist,81,8,1,1,,,0,,,logistiek; communication; gmp; iso 9001
+NL,Netherlands,physiotherapist,324,17,0,0,,,0,,,rijbewijs; bls; patient care
+NL,Netherlands,product-management,601,176,63,39,,,0,,,communication; supply chain; excel; llm
+NL,Netherlands,project-management,5937,345,71,34,,,0,,,rijbewijs; project management; logistiek; communication
+NL,Netherlands,sales-management,452,159,23,16,,,0,,,crm; communication; rijbewijs; salesforce
+NL,Netherlands,software-dev,2243,315,115,69,EUR,YEAR,7,56000.0,142500.0,plc; python; java; communication
+NL,Netherlands,software-engineering,1927,250,84,53,,,0,,,plc; python; java; azure
+NL,Netherlands,supply-chain-logistics,16586,430,82,32,,,0,,,logistiek; rijbewijs; teamwork; supply chain
+NL,Netherlands,teacher-education,4293,43,8,1,,,0,,,logistiek; rijbewijs; bls; communication
+NL,Netherlands,tech-internet,3800,553,215,111,EUR,YEAR,15,51000.0,112500.0,plc; azure; python; kubernetes
+NZ,New Zealand,all-roles,6501,1046,1083,118,NZD,YEAR,13,80800.0,180000.0,communication; customer service; teamwork; excel
+NZ,New Zealand,accountant,44,29,8,5,,,0,,,excel; audit; cpa; budgeting
+NZ,New Zealand,accounting-finance,81,49,13,8,,,0,,,audit; excel; communication; cpa
+NZ,New Zealand,baker-pastry,90,28,20,3,,,0,,,food safety; customer service; communication; stock control
+NZ,New Zealand,business-analyst,21,17,6,4,,,0,,,communication; sql; azure; project management
+NZ,New Zealand,chef-hospitality,66,25,9,2,,,0,,,food safety; communication; stock control; food preparation
+NZ,New Zealand,construction-trades,156,79,23,9,,,0,,,communication; troubleshooting; azure; customer service
+NZ,New Zealand,cybersecurity-qa,17,7,0,0,,,0,,,communication; azure; gcp; python
+NZ,New Zealand,data-ai,67,46,14,7,,,0,,,communication; python; azure; sql
+NZ,New Zealand,data-engineering,16,15,2,2,,,0,,,python; data modelling; azure; snowflake
+NZ,New Zealand,delivery-logistics,28,11,2,1,,,0,,,communication; customer service; forklift; clean driving record
+NZ,New Zealand,design-ux,15,12,2,2,,,0,,,communication; figma; crm; project management
+NZ,New Zealand,devops-cloud,35,19,6,2,,,0,,,communication; aws; troubleshooting; azure
+NZ,New Zealand,finance-accounting,86,53,14,8,,,0,,,audit; excel; communication; cpa
+NZ,New Zealand,fullstack-engineering,15,11,4,3,,,0,,,react; communication; java; aws
+NZ,New Zealand,healthcare,190,46,18,8,,,0,,,communication; patient care; teamwork; clinical assessment
+NZ,New Zealand,hospitality,157,38,25,3,,,0,,,food safety; communication; customer service; food preparation
+NZ,New Zealand,marketing,27,21,6,2,,,0,,,communication; crm; seo; customer service
+NZ,New Zealand,mechanic-technician,15,11,3,2,,,0,,,communication; teamwork; hvac; plc
+NZ,New Zealand,mechanical-electrical,56,32,9,4,,,0,,,communication; project management; troubleshooting; cad
+NZ,New Zealand,nurse-healthcare,105,33,17,8,,,0,,,communication; clinical assessment; patient care; teamwork
+NZ,New Zealand,physiotherapist,16,8,0,0,,,0,,,communication
+NZ,New Zealand,product-management,19,16,4,4,,,0,,,communication; payroll; aws; docker
+NZ,New Zealand,project-management,70,44,21,11,,,0,,,project management; communication; procurement; pmp
+NZ,New Zealand,sales-management,35,21,4,2,,,0,,,communication; crm; excel; driving licence
+NZ,New Zealand,software-dev,101,50,24,10,,,0,,,communication; aws; azure; react
+NZ,New Zealand,software-engineering,78,39,21,8,,,0,,,communication; azure; aws; react
+NZ,New Zealand,supply-chain-logistics,62,33,7,4,,,0,,,communication; customer service; forklift; teamwork
+NZ,New Zealand,teacher-education,48,13,7,2,,,0,,,first aid; communication; classroom management; customer service
+NZ,New Zealand,tech-internet,174,76,35,12,,,0,,,communication; aws; azure; python
+SG,Singapore,all-roles,118321,17875,228,18,SGD,MONTH,74314,2700.0,7000.0,communication; excel; troubleshooting; customer service
+SG,Singapore,accountant,657,345,0,0,SGD,MONTH,372,3800.0,6500.0,excel; audit; communication; reconciliation
+SG,Singapore,accounting-finance,1542,767,1,1,SGD,MONTH,991,2700.0,7000.0,excel; audit; communication; budgeting
+SG,Singapore,ai-engineering,330,160,1,1,SGD,MONTH,99,5481.5,13000.0,python; llm; communication; docker
+SG,Singapore,baker-pastry,1682,873,0,0,SGD,MONTH,1358,2500.0,5500.0,food preparation; food safety; sanitation; communication
+SG,Singapore,business-analyst,678,274,4,1,SGD,MONTH,341,5000.0,10000.0,communication; project management; excel; data analysis
+SG,Singapore,care-worker,136,43,0,0,,,0,,,patient care; communication; food safety; classroom management
+SG,Singapore,chef-hospitality,1380,726,0,0,SGD,MONTH,1087,2600.0,6000.0,food preparation; food safety; sanitation; communication
+SG,Singapore,construction-trades,2842,1374,5,1,SGD,MONTH,2143,3000.0,6500.0,communication; procurement; excel; autocad
+SG,Singapore,cybersecurity-qa,450,270,0,0,SGD,MONTH,251,4000.0,10400.0,communication; troubleshooting; python; aws
+SG,Singapore,data-ai,2237,660,15,2,SGD,MONTH,666,5000.0,11500.0,communication; python; sql; llm
+SG,Singapore,data-engineering,384,195,1,1,SGD,MONTH,106,5000.0,10150.0,python; sql; data modelling; spark
+SG,Singapore,delivery-logistics,349,252,0,0,SGD,MONTH,343,2500.0,5000.0,driving license; driving licence; communication; clean driving record
+SG,Singapore,design-ux,503,330,0,0,SGD,MONTH,254,2800.0,6000.0,communication; autocad; figma; project management
+SG,Singapore,devops,272,134,0,0,SGD,MONTH,153,4900.0,10000.0,docker; aws; kubernetes; azure
+SG,Singapore,devops-cloud,1240,454,0,0,SGD,MONTH,724,4275.0,9000.0,troubleshooting; communication; azure; aws
+SG,Singapore,finance-accounting,1677,836,1,1,SGD,MONTH,1023,2700.0,7000.0,excel; audit; communication; budgeting
+SG,Singapore,fullstack-engineering,330,144,0,0,SGD,MONTH,185,5500.0,10500.0,communication; aws; docker; azure
+SG,Singapore,healthcare,3204,414,0,0,SGD,MONTH,2835,3000.0,7000.0,communication; patient care; teamwork; customer service
+SG,Singapore,hospitality,2498,1147,0,0,SGD,MONTH,2060,2500.0,5200.0,food safety; food preparation; communication; sanitation
+SG,Singapore,hr-recruiting,334,212,0,0,SGD,MONTH,230,3500.0,8000.0,communication; payroll; excel; budgeting
+SG,Singapore,marketing,948,585,0,0,SGD,MONTH,532,3175.0,8000.0,communication; seo; project management; crm
+SG,Singapore,mechanic-technician,206,123,0,0,SGD,MONTH,151,2300.0,4000.0,troubleshooting; preventive maintenance; communication; plc
+SG,Singapore,mechanical-electrical,1050,468,0,0,SGD,MONTH,713,3000.0,7000.0,communication; troubleshooting; cad; autocad
+SG,Singapore,nurse-healthcare,1925,192,0,0,SGD,MONTH,1783,3000.0,6000.0,patient care; communication; teamwork; clinical assessment
+SG,Singapore,pharmacist,239,36,0,0,SGD,MONTH,215,3000.0,5000.0,communication; reconciliation; patient care; gmp
+SG,Singapore,physiotherapist,199,81,0,0,SGD,MONTH,174,4000.0,7987.5,communication; patient care; clinical assessment; teamwork
+SG,Singapore,product-management,783,302,2,1,SGD,MONTH,151,5000.0,11000.0,communication; data analysis; project management; sql
+SG,Singapore,project-management,2125,1019,0,0,SGD,MONTH,1495,5000.0,11000.0,project management; communication; procurement; pmp
+SG,Singapore,sales-management,995,513,0,0,SGD,MONTH,549,4000.0,9500.0,communication; crm; customer service; procurement
+SG,Singapore,software-dev,2191,640,6,4,SGD,MONTH,922,5000.0,11000.0,communication; java; python; aws
+SG,Singapore,software-engineering,1733,561,6,4,SGD,MONTH,734,4500.0,11375.0,communication; java; python; troubleshooting
+SG,Singapore,supply-chain-logistics,1000,561,1,1,SGD,MONTH,743,2000.0,5000.0,supply chain; communication; forklift; driving license
+SG,Singapore,teacher-education,1573,524,1,1,SGD,MONTH,1276,2200.0,5000.0,communication; classroom management; teamwork; excel
+SG,Singapore,tech-internet,4125,1051,6,4,SGD,MONTH,2003,4500.0,10500.0,communication; troubleshooting; java; python
+US,United States,all-roles,3190254,111177,381259,6659,USD,HOUR,175181,16.0,30.0,communication; customer service; patient care; teamwork
+US,United States,accountant,7718,4686,956,536,USD,YEAR,1323,62000.0,110000.0,excel; communication; gaap; cpa
+US,United States,accounting-finance,18323,8457,2358,984,USD,YEAR,2429,65000.0,130000.0,excel; communication; audit; cpa
+US,United States,ai-engineering,2081,1150,345,181,USD,YEAR,504,125000.0,278000.0,python; llm; aws; communication
+US,United States,baker-pastry,46451,5648,1594,148,USD,HOUR,4504,15.0,21.555,sanitation; food safety; food preparation; teamwork
+US,United States,business-analyst,3568,1794,821,347,USD,YEAR,404,74625.5,143141.75,communication; sql; excel; project management
+US,United States,care-worker,22952,2936,1286,62,USD,HOUR,7397,15.0,21.0,communication; teamwork; first aid; budgeting
+US,United States,chef-hospitality,35412,5089,1236,136,USD,HOUR,3374,16.0,22.0,sanitation; food safety; food preparation; communication
+US,United States,construction-trades,46811,10808,6405,1114,USD,HOUR,3375,20.0,45.0,communication; troubleshooting; customer service; welding
+US,United States,cybersecurity-qa,4906,2165,998,403,USD,YEAR,1064,128000.0,260000.0,communication; aws; python; azure
+US,United States,data-ai,17332,5792,3787,1001,USD,YEAR,2968,100000.0,250000.0,python; communication; sql; data analysis
+US,United States,data-engineering,3054,1550,565,269,USD,YEAR,556,110000.0,225100.0,python; sql; communication; azure
+US,United States,delivery-logistics,11788,2783,1176,170,USD,HOUR,640,18.3675,29.4175,customer service; communication; clean driving record; forklift
+US,United States,design-ux,3911,1920,484,236,USD,YEAR,541,70000.0,190000.0,communication; figma; project management; customer service
+US,United States,devops,2240,1033,376,173,USD,YEAR,243,120000.0,220000.0,kubernetes; docker; aws; troubleshooting
+US,United States,devops-cloud,16527,4150,2398,644,USD,YEAR,1763,100000.0,210000.0,communication; troubleshooting; python; azure
+US,United States,finance-accounting,20098,8907,2598,1030,USD,YEAR,2610,65000.0,134125.25,communication; excel; audit; cpa
+US,United States,fullstack-engineering,2181,913,284,123,USD,YEAR,374,110000.0,230000.0,docker; azure; java; aws
+US,United States,healthcare,242994,11925,28227,627,USD,HOUR,16252,17.0,47.0,patient care; communication; bls; teamwork
+US,United States,hospitality,81419,7478,2888,203,USD,HOUR,7013,15.0,21.0,sanitation; communication; food safety; customer service
+US,United States,hr-recruiting,5676,2919,1143,393,USD,YEAR,1049,70000.0,195600.0,communication; customer service; excel; payroll
+US,United States,marketing,11570,5935,1632,753,USD,YEAR,2320,75000.0,187096.25,communication; project management; crm; seo
+US,United States,mechanic-technician,19571,5273,2250,394,USD,HOUR,2082,19.0,30.0,troubleshooting; plumbing; hvac; preventive maintenance
+US,United States,mechanical-electrical,16600,3983,2828,623,USD,YEAR,1688,92825.0,200000.0,communication; troubleshooting; cad; autocad
+US,United States,nurse-healthcare,118602,7297,15139,412,USD,HOUR,4922,31.115,55.0,patient care; bls; communication; teamwork
+US,United States,pharmacist,16490,1033,1507,121,USD,HOUR,125,55.0,77.88,patient care; customer service; communication; inventory management
+US,United States,physiotherapist,28669,2198,3273,132,USD,HOUR,1170,40.0,78.75,patient care; communication; bls; teamwork
+US,United States,product-management,11742,4150,2765,821,USD,YEAR,2698,131000.0,265000.0,communication; supply chain; project management; sql
+US,United States,project-management,28241,7507,3811,991,USD,YEAR,2608,75000.0,155000.0,project management; communication; procurement; pmp
+US,United States,sales-management,14357,3988,3971,386,USD,YEAR,1615,60740.0,180000.0,communication; customer service; crm; teamwork
+US,United States,software-dev,31080,6491,6990,1054,USD,YEAR,6957,134437.33,279000.0,communication; python; java; aws
+US,United States,software-engineering,28293,5867,6651,991,USD,YEAR,6245,135000.0,280000.0,communication; python; java; aws
+US,United States,supply-chain-logistics,32205,6882,4759,551,USD,HOUR,1840,18.0,26.0,forklift; communication; customer service; supply chain
+US,United States,teacher-education,43447,6301,4654,359,USD,HOUR,4939,16.0,24.0,communication; classroom management; first aid; teamwork
+US,United States,tech-internet,57077,10253,11393,1613,USD,YEAR,10782,128000.0,275000.0,communication; python; troubleshooting; aws
